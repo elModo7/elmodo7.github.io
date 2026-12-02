@@ -1153,7 +1153,7 @@
         "date": "2026/12/02",
         "description": "A chat-driven controller that translates Twitch messages into local game inputs.",
         "id": 30,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/twitch_plays_ahk.jpg",
         "tags": [
             "ahk",
             "twitch_irc",
@@ -1181,7 +1181,7 @@
         "date": "2026/12/02",
         "description": "A door-transition mod for the original Windows release and the GOG release.",
         "id": 31,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/re1_doorskip.jpg",
         "tags": [
             "ahk",
             "windows",
@@ -1213,7 +1213,7 @@
         "date": "2026/12/02",
         "description": "A modular Twitch IRC bot with console and desktop variants.",
         "id": 32,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/twitch_chat_bot.jpg",
         "tags": [
             "ahk",
             "twitch_irc",
@@ -1246,7 +1246,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey bot that polls Telegram for messages and button callbacks.",
         "id": 33,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/telegram_bot.jpg",
         "tags": [
             "ahk",
             "telegram_bot_api",
@@ -1275,7 +1275,7 @@
         "date": "2026/12/02",
         "description": "A DeSmuME automation experiment for the Luigi poker minigame.",
         "id": 34,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/mario_ds_poker_bot.jpg",
         "tags": [
             "ahk",
             "desmume",
@@ -1307,7 +1307,7 @@
         "date": "2026/12/02",
         "description": "A Windows session-event listener that reports lock and unlock events to Discord.",
         "id": 35,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/windows_unlock_notify.jpg",
         "tags": [
             "ahk",
             "windows",
@@ -1340,7 +1340,7 @@
         "date": "2026/12/02",
         "description": "A reusable AutoHotkey wrapper for Tuya Cloud device operations.",
         "id": 36,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/tuya4ahk.jpg",
         "tags": [
             "ahk",
             "tuya_cloud",
@@ -1369,7 +1369,7 @@
         "date": "2026/12/02",
         "description": "A VisualBoyAdvance screen-recognition experiment that watches for shiny encounters.",
         "id": 37,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_gen3_shiny_hunting_bot.jpg",
         "tags": [
             "ahk",
             "visualboyadvance",
@@ -1397,7 +1397,7 @@
         "date": "2026/12/02",
         "description": "A scene-based desktop story with custom dialogue and interactive rooms.",
         "id": 38,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_visual_novel.jpg",
         "tags": [
             "ahk",
             "windows_gui",
@@ -1429,7 +1429,7 @@
         "date": "2026/12/02",
         "description": "An Animal Crossing-themed desktop calendar that reveals surprises over December.",
         "id": 39,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/animal_crossing_advent_calendar.jpg",
         "tags": [
             "ahk",
             "windows_gui",
@@ -1462,7 +1462,7 @@
         "date": "2026/12/02",
         "description": "A socket demo that shares window movement with another desktop window or browser view.",
         "id": 40,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/connected_windows.jpg",
         "tags": [
             "ahk",
             "tcp",
@@ -1495,7 +1495,7 @@
         "date": "2026/12/02",
         "description": "A live Windows CPU and memory dashboard built on AutoHotkey and WebSockets.",
         "id": 41,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/system_monitoring_tool_web.jpg",
         "tags": [
             "ahk",
             "win32",

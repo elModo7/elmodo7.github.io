@@ -37,6 +37,8 @@ transition. Set it to `0` for an instant change. The defaults are 4000 and 650
 milliseconds. Article pages show their cover and offer image selection and
 playback controls when there are several images. With reduced motion enabled,
 images change only when selected.
+The Personal Projects list offers an **Animate covers** switch for visitors who
+want to enable its slideshows while reduced motion is active.
 
 ## Web Preview:
 ### About

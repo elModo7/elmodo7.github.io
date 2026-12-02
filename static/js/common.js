@@ -109,10 +109,14 @@ class ArticleCoverGallery extends HTMLElement {
 		}
 	}
 
+	prefersReducedMotion() {
+		return window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+			!this.closest("[data-animate-covers]");
+	}
+
 	advance() {
 		const focusedCard = this.closest("a.article-link:focus-visible");
-		const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-		if (this.animation || document.hidden || reducedMotion || focusedCard) {
+		if (this.animation || document.hidden || this.prefersReducedMotion() || focusedCard) {
 			this.schedule();
 			return;
 		}
@@ -136,8 +140,7 @@ class ArticleCoverGallery extends HTMLElement {
 			return;
 		}
 
-		const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-		const fade = reducedMotion ? 0 : Number(this.dataset.fadeMs);
+		const fade = this.prefersReducedMotion() ? 0 : Number(this.dataset.fadeMs);
 		if (fade > 0) {
 			const animation = next.animate({ opacity: [0, 1], zIndex: [1, 1] }, { duration: fade, easing: "ease-in-out", fill: "forwards" });
 			this.animation = animation;

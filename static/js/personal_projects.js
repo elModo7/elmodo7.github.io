@@ -7,7 +7,11 @@ function personalProjectsEvents(){
 	const totalPages = Math.ceil(personalProjects.length / itemsPerPage);
 	const pageStart = personalProjectsPage * itemsPerPage;
 	const pageProjects = personalProjects.slice(pageStart, pageStart + itemsPerPage);
-	var personalProjectsHTML = '';
+	const showMotionToggle = window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+		pageProjects.some(project => articleGalleryImages(project).length > 1);
+	var personalProjectsHTML = showMotionToggle ?
+		'<div class="custom-control custom-switch"><input type="checkbox" class="custom-control-input" id="animate_project_covers">' +
+		'<label class="custom-control-label" for="animate_project_covers">Animate covers</label></div>' : '';
 	for (const [key, value] of pageProjects.entries()) {
 		if(key % itemsPerRow == 0){
 			personalProjectsHTML += '<div class="row mt-4">';
@@ -44,9 +48,33 @@ function personalProjectsEvents(){
 	}
 	
 	$("#body_personal_projects").html(personalProjectsHTML);
+	bindProjectCoverMotion();
 	loadBreadcrumbEvents();
 	bindPersonalProjectsPagination();
 	bindArticles(); // Important after pagination
+}
+
+function bindProjectCoverMotion() {
+	const list = document.getElementById("body_personal_projects");
+	const toggle = document.getElementById("animate_project_covers");
+	list.removeAttribute("data-animate-covers");
+	if (!toggle) return;
+
+	const preference = "personalProjects.animateCovers";
+	try {
+		toggle.checked = localStorage.getItem(preference) === "true";
+	} catch {
+		// The switch still works for the open page if storage is unavailable.
+	}
+	list.toggleAttribute("data-animate-covers", toggle.checked);
+	toggle.addEventListener("change", () => {
+		list.toggleAttribute("data-animate-covers", toggle.checked);
+		try {
+			localStorage.setItem(preference, String(toggle.checked));
+		} catch {
+			// Keep the current selection even when the browser can't save it.
+		}
+	});
 }
 
 function bindPersonalProjectsPagination(){
