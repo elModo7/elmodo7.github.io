@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Resident Evil 1 Door Skip</h1>
+    <p><em>A door-transition mod for the original Windows release and the GOG release.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-door-open" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows / Game Modding</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Version-specific entry points</h3>
+    <p>The archive includes separate AutoHotkey v1 scripts for the original Windows executable and the GOG release. Each script includes the Windows process access it needs. There is no shared service or configuration file that can automatically turn support for one build into support for another.</p>
+    <h3>Timing and process lifetime</h3>
+    <p>The GOG variant uses a short repeating timer around its process check and in-memory update. The game owns the door-transition logic. The external script supplies the build-specific modification while the matching game process is available.</p>
+    <h3>Compatibility boundary</h3>
+    <p>The mod does its work through Win32 process APIs from AutoHotkey. The executable on disk is outside the runtime update path. If the running process or its version changes, the process lookup and expected game state are the two parts that must still match.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Identify which Windows release is running.</li>
+        <li>Use the corresponding script in a local game session.</li>
+        <li>Compare a door transition with and without the mod active.</li>
+    </ol>
+</div>

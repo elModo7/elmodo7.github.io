@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>EmuHook Java</h1>
+    <p><em>A Java build of EmuHook with emulator discovery and memory utilities packaged as a Spring Boot application.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-microchip" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">Java / Spring Boot / Emulators / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>What the packaged build exposes</h3>
+    <p>The available <code>EmuHook-0.1.2.jar</code> is a Spring Boot executable archive. Its application class, <code>MemoryController</code>, request DTOs, response DTO, and model enumerations are bundled separately from the dependencies. The class signatures show a concrete controller method named <code>getArduinoValueSimple</code>.</p>
+    <h3>Emulator and process utilities</h3>
+    <p><code>EmulatorUtils</code> exposes running-emulator discovery. <code>MemUtils</code> exposes process lookup and helpers for different emulator RAM regions, including work RAM and save RAM. <code>WinModuleFind</code> supplies native module lookup, and the signatures use JNA pointer types at the Windows boundary.</p>
+    <h3>Reading the evidence</h3>
+    <p>The controller, discovery, and native helper roles are visible in the packaged classes. This description is based on the compiled build and its public signatures. It describes the boundaries that can be inspected there without assuming that every helper is exposed as an HTTP operation.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Use a supported emulator with a local test game.</li>
+        <li>Confirm the Java build recognizes the intended emulator and ROM type.</li>
+        <li>Compare one read-only result with a known game value.</li>
+    </ol>
+</div>

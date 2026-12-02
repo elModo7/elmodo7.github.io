@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Godot and AutoHotkey over WebSockets and TCP</h1>
+    <p><em>A pair of demos for exchanging messages between Godot and desktop scripts.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Godot / WebSocket / TCP</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>WebSocket example</h3>
+    <p>The Godot scene uses <code>WebSocketPeer</code> and polls its state from <code>_process</code>. The archive also contains a browser client. On the AutoHotkey side, the <code>Socket</code> include and receipt callbacks are responsible for native socket traffic. The example keeps position and gesture events separate from updates in the client view.</p>
+    <h3>TCP example</h3>
+    <p>The other Godot project uses <code>StreamPeerTCP</code>. A reusable client script owns connect, read, and send behavior. The scene subscribes to connection, data, disconnection, and error notifications, and has a separate timed-connect path.</p>
+    <h3>Practical difference between the clients</h3>
+    <p>The WebSocket client gets message framing from its transport. A plain TCP client receives a stream and must interpret the application's message format. In both examples Godot drives polling from its frame loop, while AutoHotkey can respond through socket events.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Run a demo locally and connect its corresponding client.</li>
+        <li>Send a short test message and observe it at both ends.</li>
+        <li>Repeat with the other transport and compare how the receiver handles the message.</li>
+    </ol>
+</div>

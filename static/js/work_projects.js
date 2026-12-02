@@ -25,7 +25,7 @@ function workProjectsEvents(){
 		}
 		workProjectsHTML += '</div>';
 		workProjectsHTML += '<a ' + (value.url == '' ? '' : ('href="' + value.url + '" target="_blank"')) + ' class="link article-link flex-grow-1 d-flex flex-column" article="' + value.page + '" title="' + value.title + '" description="' + value.description + '">';
-		workProjectsHTML +=	'<div class="article-image column mb-3 mt-2"><div><figure><img src="' + value.img + '" alt="' + value.title + '" class="img-fluid article-image w-100"></figure></div></div>';
+		workProjectsHTML +=	'<div class="article-image column mb-3 mt-2"><div>' + renderArticleImage(value) + '</div></div>';
 		if(value.ribbon && value.ribbon.color && value.ribbon.name){
 			workProjectsHTML +=	'<div class="ribbon-wrapper ribbon-lg">';
 			workProjectsHTML +=	'<div class="ribbon ' + value.ribbon.color + ' text-lg">' + value.ribbon.name + '</div></div>';

@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon FireRed Tracker and Shiny Hunt Calculator</h1>
+    <p><em>A live emulator tracker paired with encounter odds and soft-reset calculations.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Game Boy Advance / Emulators / Probability</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Emulator access and decoding</h3>
+    <p><code>gba_mem</code> finds and reads the supported emulator. <code>PokemonFireRed_MemoryDecryption</code> interprets encoded game structures before the tracker displays them. This layering keeps emulator support separate from Pokémon data interpretation and allows the GUI to consume decoded values.</p>
+    <h3>Desktop and web views</h3>
+    <p>The desktop tracker polls game state on a periodic timer and includes <code>vSync</code> and <code>CustomFont</code>. The archive provides separate web entry and HTML variants. These offer alternate presentations for live data, while the desktop variant owns its own windows and controls.</p>
+    <h3>Independent probability tool</h3>
+    <p><code>Shiny Simulator.ahk</code> contains <code>calculateShinySoftResets</code>. It relates encounter probability to a target chance and an attempt count. This calculation can run independently of emulator attachment and distinguishes planning a hunt from observing an actual encounter.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the tracker against a supported local emulator.</li>
+        <li>Compare a known game value with the tracker output.</li>
+        <li>Run the simulator with a few different target probabilities and compare the attempt counts.</li>
+    </ol>
+</div>

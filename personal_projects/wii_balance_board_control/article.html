@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Wii Balance Board Control</h1>
+    <p><em>An AutoHotkey monitor for Wii Balance Board readings and calibration.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-balance-scale" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Wii Balance Board / AHKHID / Raw Input</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Connecting to the board</h3>
+    <p>The monitor uses <code>AHKHID.ahk</code> to find the board and receive <code>WM_INPUT</code> reports. It also opens a HID output path for commands such as selecting data reporting or requesting status. Receiving sensor data and configuring the board use distinct report paths.</p>
+    <h3>Calibrating the readings</h3>
+    <p>The monitor reads and parses calibration data, then uses <code>RawToKg</code> to convert raw sensor values. The tare operation applies a display baseline above that conversion. Calibration belongs to the board, whereas tare is an action the user takes for the current measurement.</p>
+    <h3>Rendering and cleanup</h3>
+    <p><code>OnRawInput</code> collects the latest data. A separate <code>RenderUI</code> timer updates the display, so interface refresh need not run for every incoming report. Connect and cleanup routines maintain the handles and event registration around the monitoring session.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Pair the board and open the monitor.</li>
+        <li>Tare the board with nothing on it.</li>
+        <li>Apply a known test weight and check the values change in the expected direction.</li>
+    </ol>
+</div>

@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Tuya4AHK</h1>
+    <p><em>A reusable AutoHotkey wrapper for Tuya Cloud device operations.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Tuya Cloud / REST / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Library layout</h3>
+    <p>The example includes <code>Tuya4AHK.ahk</code>. The library distribution includes <code>cJSON.ahk</code> for JSON and <code>CNG.ahk</code> for Windows cryptography. Consumers call methods on the AutoHotkey class and can leave serialization and request signing to the library.</p>
+    <h3>Authentication and transport</h3>
+    <p>The library acquires an access token and has a refresh path. It prepares the string to sign for a request using Tuya's signing scheme and HMAC-SHA256. WinHTTP handles the network request. Credentials and token state belong to this layer, while device IDs and requested operations come from the caller.</p>
+    <h3>Status and command paths</h3>
+    <p>A device query returns JSON that the class can decode into AutoHotkey data. A command takes the device identity and a payload for an operation supported by that device. Both use the same request pipeline, which also handles the request's authentication context.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Configure a Tuya project for a device you control.</li>
+        <li>Read its status using the wrapper.</li>
+        <li>Try a reversible change and confirm the new state through another status query.</li>
+    </ol>
+</div>

@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>LibreDeck in Godot</h1>
+    <p><em>A Godot client for the LibreDeck macro server with configurable button layouts.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-th-large" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">Godot / GDScript / TCP / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Godot scene and transport</h3>
+    <p><code>Main.gd</code> connects the deck's button-action signal to the application. <code>TcpClient.gd</code> owns the <code>StreamPeerTCP</code> connection and its frame polling. It sends a JSON line identifying the visual button and action file and consumes server feedback separately.</p>
+    <h3>Synchronizing the panel assets</h3>
+    <p><code>ResourcePackManager.gd</code> checks whether a resource pack needs to be downloaded and can extract the ZIP used for button images and metadata. It has size and digest helpers for the synchronization decision. The deck can build its layout from the pack independently of how a macro is executed.</p>
+    <h3>Who performs an action</h3>
+    <p>The Godot client owns settings, layout, and status display. The LibreDeck server executes the server-relative action indicated by the button. A layout change such as normal to XL therefore affects navigation and presentation without moving the execution responsibility to Godot.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Connect the client to a local LibreDeck server.</li>
+        <li>Open a button folder and try a harmless macro.</li>
+        <li>Switch layouts and check that the correct buttons and folder navigation remain available.</li>
+    </ol>
+</div>

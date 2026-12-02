@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>IRC Desktop and Web Clients</h1>
+    <p><em>IRC client prototypes for an AutoHotkey desktop window and a WebSocket browser view.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-comments" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / IRC / Neutron / WebSocket</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Native client</h3>
+    <p><code>Chat.ahk</code> includes <code>Neutron</code>, <code>Socket</code>, and the <code>IRC</code> helper. The host manages the desktop window and exposes a send action to the embedded page. A delayed-join timer separates joining a channel from the startup of the interface.</p>
+    <h3>Browser client</h3>
+    <p>The standalone HTML version uses a JavaScript WebSocket connection. It has functions for parsing IRC lines, extracting nicknames, joining and sending. Text escaping and link formatting live in the presentation layer so protocol text can be rendered by the browser safely as chat content.</p>
+    <h3>What is shared</h3>
+    <p>Both clients express the same operations as IRC events, including joining and sending messages. They have separate connection implementations suited to their runtime. This lets browser and desktop UI ideas be tested against a similar protocol without requiring the same networking code.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the test environment and join a channel with the desktop client.</li>
+        <li>Open the browser client and send a message from each view.</li>
+        <li>Check that channel and nickname data match across both clients.</li>
+    </ol>
+</div>

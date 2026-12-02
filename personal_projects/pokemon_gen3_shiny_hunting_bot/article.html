@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon Gen III Shiny Hunting Bot</h1>
+    <p><em>A VisualBoyAdvance screen-recognition experiment that watches for shiny encounters.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-star" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / VisualBoyAdvance / ImageSearch</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Window and image inputs</h3>
+    <p>The main script keeps the hunting loop inside <code>AutoShiny Pokemon.ahk</code>. Its image-check helper uses <code>ImageSearch</code> against the emulator display. This ties recognition to reference images and window geometry, so scaling and emulator presentation matter as much as the detection loop.</p>
+    <h3>Recognition and capture</h3>
+    <p>The bot waits for the relevant game screen before checking the next image. The separate <code>Capture.ahk</code> helper loads <code>Gdip.ahk</code> and a window-position helper. It creates a bitmap of the screen region, writes the image, and disposes the bitmap after capture.</p>
+    <h3>Reviewing matches</h3>
+    <p>The archive includes a mail helper alongside the screenshot code. Detection can therefore result in a saved image and an external alert. A saved frame gives the user a way to review whether a visual match represented an actual encounter.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the target game in the expected VisualBoyAdvance layout.</li>
+        <li>Test the recognition loop against recorded or known encounter states.</li>
+        <li>Check that a positive match leaves enough evidence to review the result.</li>
+    </ol>
+</div>

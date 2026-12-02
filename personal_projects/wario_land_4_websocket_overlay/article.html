@@ -1,0 +1,40 @@
+<div class="cl-preview-section mb-4">
+    <h1>Wario Land 4 WebSocket Overlay</h1>
+    <p><em>An OBS browser overlay for Wario Land 4 progress, driven by JSON over WebSockets.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">HTML / JavaScript / WebSocket / Go</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>This version of the Wario Land 4 overlay is an HTML page designed for an OBS browser source. It presents the current stage, its collectibles, and the player's progress across the game's passages.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Go simulator and state hub</h3>
+    <p>The test server uses Go's HTTP server and Gorilla WebSocket. A <code>Hub</code> keeps the current state and connected clients, with a mutex for shared access. New clients receive a complete state, and the project has HTTP handlers for inspecting or changing the simulated snapshot.</p>
+    <h3>Messages and rendering</h3>
+    <p>The browser recognizes <code>replace</code> and <code>patch</code> JSON messages. A replacement becomes the complete current state. A patch is merged into a copy of the active state before rendering. Separate render functions update the current collectibles, summary and passage views.</p>
+    <h3>Development without a live game</h3>
+    <p>The Go ticker can change selected values periodically. Manual updates can target a known stage. The HTML reports connection status and retries a dropped socket. Together these make the overlay testable in OBS or a browser without depending on an emulator reader for this copy of the project.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the Go test server and open the HTML overlay in a browser or OBS.</li>
+        <li>Confirm the current stage and collectible status match the sample state.</li>
+        <li>Send a partial update and check that the other indicators keep their previous values.</li>
+    </ol>
+</div>

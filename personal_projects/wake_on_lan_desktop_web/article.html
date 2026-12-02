@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Wake on LAN Web in AutoHotkey</h1>
+    <p><em>A desktop web panel for sending Wake-on-LAN requests from an AutoHotkey application.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-power-off" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Neutron / HTML / Wake-on-LAN</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Embedded browser interface</h3>
+    <p>The launcher includes <code>Neutron</code> and hosts a bundled HTML page inside the Windows application. The page handles presentation and sends the selected action to the AutoHotkey side. The UI can use standard web controls while still running as a desktop tool.</p>
+    <h3>Native action boundary</h3>
+    <p>The AutoHotkey launcher handles the wake action. It also has a <code>DynaRun</code> helper and its own application-close and tray-click handling. Keeping this behavior in the host lets the page remain a view while the native script owns the application's runtime.</p>
+    <h3>Deployment model</h3>
+    <p>The HTML and scripts are distributed with the desktop launcher. This version does not require the separate Java REST backend shown elsewhere in the portfolio. Its key boundary is the call between the embedded page and the native action that can send a Wake-on-LAN request.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the desktop panel on a local test network.</li>
+        <li>Select a test device configured for Wake-on-LAN.</li>
+        <li>Send a wake request and confirm the device powers on.</li>
+    </ol>
+</div>

@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Game Boy Color Rumble for Emulators</h1>
+    <p><em>An AutoHotkey bridge that maps emulated rumble events to a Windows XInput controller.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Game Boy Color / EmuHook / XInput</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>State from the emulator</h3>
+    <p>The Pokémon Pinball example includes <code>EmuHook</code> to attach to the supported local emulator and read the game's rumble state. The game loop samples that value. The adapter exposes game memory to the example, and the example interprets what that particular value means for vibration.</p>
+    <h3>State to the controller</h3>
+    <p><code>XinputV2</code> initializes the Windows controller interface. The example uses <code>XInput_SetState</code> to apply the interpreted state to a controller. Both the start and end of an in-game rumble event matter because the host controller needs an explicit state update when the effect ends.</p>
+    <h3>Per-game behavior</h3>
+    <p>The archive includes examples for more than one Game Boy Color game. They share the idea of forwarding a game signal to XInput, but the emulator lookup and the meaning of the observed value depend on the title and setup.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Run a supported local emulator and connect an XInput controller.</li>
+        <li>Trigger a known in-game vibration event.</li>
+        <li>Check that the vibration starts and stops in sync with the event.</li>
+    </ol>
+</div>

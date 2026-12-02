@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>AutoSplitter from Scratch in AutoHotkey</h1>
+    <p><em>A Resident Evil 1 speedrun timer that advances on configured room transitions.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-stopwatch" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / JSON / Windows / Speedrunning</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Game-facing layer</h3>
+    <p>The entry point loads <code>mem</code> and <code>re1996</code>. The former handles local process reads and the game-specific helper supplies the stage and room information. This keeps the split definition independent of how each room identifier is obtained.</p>
+    <h3>Authoring a route</h3>
+    <p>The same AutoHotkey application has an authoring flow and a running flow. The authoring controls let a runner add splits and inspect them in the split view. The <code>JSON</code> helper makes the route data durable and shareable between runs.</p>
+    <h3>Progress through the route</h3>
+    <p>A polling loop tracks the previous room separately from <code>currentSplit</code>. This allows the code to decide whether movement represents a new observation and whether it advances the configured route. The display uses the current split index while the game adapter continues reporting room state.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Create a short route with a few known room transitions.</li>
+        <li>Start the timer and move through the rooms in order.</li>
+        <li>Confirm each checkpoint advances once and that the next split remains visible.</li>
+    </ol>
+</div>

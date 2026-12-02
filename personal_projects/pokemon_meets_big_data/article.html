@@ -1,0 +1,47 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon Meets Big Data</h1>
+    <p><em>A Pokémon Crystal research toolkit that turns live emulator state into a set of views for exploring the game.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-chart-bar" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / EmuHook / Game Boy Color / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>The Pokémon Crystal Research Toolkit runs alongside the emulator and displays game data as play progresses. It combines a live map with a trainer card, views for both Pokémon teams, and a daycare manager.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Emulator adapter and domain decoder</h3>
+    <p>The AutoHotkey entry point includes <code>gba_mem</code> for attaching to a supported emulator and uses <code>pokecrystal</code> for interpreting Pokémon Crystal data. The main loop retrieves decoded information through <code>getGameData</code> and feeds the different GUI views. Emulator discovery and game interpretation stay outside the GUI routines.</p>
+    <h3>Reference data and derived fields</h3>
+    <p>The local data directory contains lookup tables for maps, species, items, trainers, moves, music, and the Pokédex. Those tables turn values into readable names. The decoder also derives game-specific fields such as Hidden Power and daycare egg shiny status before the views display them.</p>
+    <h3>One game, several readings</h3>
+    <p>The map, trainer card, battle view, and daycare view are different readings of the same session rather than independent data collection tools. Desktop polling supplies fresh observations, while lookup and derivation rules turn them into values the user can compare across a play session.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the toolkit alongside a supported English copy of Pokémon Crystal in your emulator.</li>
+        <li>Move between areas and watch the map and trainer card update.</li>
+        <li>Enter a battle or check the daycare to compare the additional views with the game’s current state.</li>
+    </ol>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Source Code</h2>
+    <ul>
+        <li><a href="https://github.com/elModo7/pokemon-crystal-research-toolkit" target="_blank" rel="noopener noreferrer">Pokémon Crystal Research Toolkit</a></li>
+    </ul>
+</div>

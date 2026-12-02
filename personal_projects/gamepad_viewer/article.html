@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Gamepad Viewer (XInput and DirectInput)</h1>
+    <p><em>A set of Windows input viewers for inspecting buttons and axes through both controller APIs.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / XInput / DirectInput / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>XInput path</h3>
+    <p>The 8BitDo viewer loads <code>XInput.ahk</code>, initializes the API, and samples <code>XInput_GetState</code> for controller state. Its sequence-checking helper works above that API layer. The value reported by the controller can be used to display a button event or evaluate a sequence.</p>
+    <h3>Joystick and DirectInput examples</h3>
+    <p>The other archive groups several joystick-viewing scripts. <code>ShowInput.ahk</code> checks joystick inputs through AutoHotkey's <code>GetKeyState</code> in a loop. The set includes separate joystick test programs, so the Windows input mode can be tested independently of the XInput examples.</p>
+    <h3>Comparing two paths</h3>
+    <p>This project is a collection of viewers and experiments, with different entry points for different controller APIs. A button label or device index from one API does not automatically identify the same control in the other. The viewers help make those differences observable.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Connect a controller in a known input mode.</li>
+        <li>Open the matching viewer and exercise the buttons and axes.</li>
+        <li>If the controller offers another mode, switch and compare the reported events.</li>
+    </ol>
+</div>

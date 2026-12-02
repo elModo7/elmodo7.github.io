@@ -729,7 +729,7 @@
         "date": "2026/12/02",
         "description": "A JSON-driven internationalization library with runtime locale selection, fallback, and interpolation.",
         "id": 18,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_i18n.jpg",
         "tags": [
             "ahk",
             "json",
@@ -757,7 +757,7 @@
         "date": "2026/12/02",
         "description": "A desktop kana trainer with recognition drills, typed answers, and local high scores.",
         "id": 19,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/nihongo_master.jpg",
         "tags": [
             "ahk",
             "windows_gui",
@@ -785,7 +785,7 @@
         "date": "2026/12/02",
         "description": "A Windows desktop experiment that places an existing application window behind the desktop icons.",
         "id": 20,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_wallpaper_engine.jpg",
         "tags": [
             "ahk",
             "win32",
@@ -817,7 +817,7 @@
         "date": "2026/12/02",
         "description": "A historical Windows wizard that prepares and launches a local Spigot server from a version and RAM selection.",
         "id": 21,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/minecraft_server_creator.jpg",
         "tags": [
             "ahk",
             "java",
@@ -850,7 +850,7 @@
         "date": "2026/12/02",
         "description": "A small AutoHotkey HTTP server that reports export progress from the Windows render dialog.",
         "id": 22,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/magix_video_export_panel.jpg",
         "tags": [
             "ahk",
             "http",
@@ -879,7 +879,7 @@
         "date": "2026/12/02",
         "description": "Read selected kana in Latin letters and type kana from romaji in Windows applications.",
         "id": 23,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/japanese_transliterator.jpg",
         "tags": [
             "ahk",
             "unicode",
@@ -911,7 +911,15 @@
         "date": "2026/12/02",
         "description": "Recognize a fixed spoken command, trigger a desktop action, and confirm it with speech.",
         "id": 24,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_voice_commands_1.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/ahk_voice_commands_1.jpg",
+                "static/img/personal_projects/ahk_voice_commands_2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
         "tags": [
             "ahk",
             "microsoft_speech",
@@ -944,7 +952,15 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey desktop overlay that queries Minecraft Java server status directly over TCP.",
         "id": 25,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/minecraft_server_desktop_widget_1.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/minecraft_server_desktop_widget_1.jpg",
+                "static/img/personal_projects/minecraft_server_desktop_widget_2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
         "tags": [
             "ahk",
             "winsock",
@@ -977,7 +993,15 @@
         "date": "2026/12/02",
         "description": "Control recording, tracking, and gimbal presets through an AutoHotkey wrapper for OSC.",
         "id": 26,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/obsbot_osc_control_1.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/obsbot_osc_control_1.jpg",
+                "static/img/personal_projects/obsbot_osc_control_2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
         "tags": [
             "ahk",
             "osc",
@@ -1010,7 +1034,15 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey console tool for Night Light state, color warmth, and monitor brightness.",
         "id": 27,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/windows_night_light_cli_1.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/windows_night_light_cli_1.jpg",
+                "static/img/personal_projects/windows_night_light_cli_2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
         "tags": [
             "ahk",
             "windows",
@@ -1020,5 +1052,1990 @@
         "title": "Windows Night Light CLI",
         "url": "",
         "page": "personal_projects/windows_night_light_cli/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Minecraft"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Twitch IRC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "REST"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Twitch chat bridge for administering Minecraft servers through MC Server Soft.",
+        "id": 28,
+        "img": "static/img/personal_projects/mcss_wrapper_1.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/mcss_wrapper_1.jpg",
+                "static/img/personal_projects/mcss_wrapper_2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
+        "tags": [
+            "ahk",
+            "minecraft",
+            "twitch_irc",
+            "rest"
+        ],
+        "title": "MCSS Wrapper",
+        "url": "",
+        "page": "personal_projects/mcss_wrapper/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Twitch IRC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Modding"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey bridge between a Twitch chat bot and a local Resident Evil 1 session.",
+        "id": 29,
+        "img": "static/img/personal_projects/re1_twitch_crowd_control_1.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/re1_twitch_crowd_control_1.jpg",
+                "static/img/personal_projects/re1_twitch_crowd_control_2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
+        "tags": [
+            "ahk",
+            "twitch_irc",
+            "windows",
+            "game_modding"
+        ],
+        "title": "Twitch Crowd Control for Resident Evil 1",
+        "url": "",
+        "page": "personal_projects/re1_twitch_crowd_control/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Twitch IRC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Input Automation"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A chat-driven controller that translates Twitch messages into local game inputs.",
+        "id": 30,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "twitch_irc",
+            "input_automation"
+        ],
+        "title": "Twitch Plays Bot in AutoHotkey",
+        "url": "",
+        "page": "personal_projects/twitch_plays_ahk/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Modding"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A door-transition mod for the original Windows release and the GOG release.",
+        "id": 31,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows",
+            "game_modding"
+        ],
+        "title": "Resident Evil 1 Door Skip",
+        "url": "",
+        "page": "personal_projects/re1_doorskip/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Twitch IRC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            },
+            {
+                "color": "badge-primary",
+                "name": "OBS"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A modular Twitch IRC bot with console and desktop variants.",
+        "id": 32,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "twitch_irc",
+            "json",
+            "obs"
+        ],
+        "title": "Twitch Chat Bot",
+        "url": "",
+        "page": "personal_projects/twitch_chat_bot/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Telegram Bot API"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WinHTTP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey bot that polls Telegram for messages and button callbacks.",
+        "id": 33,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "telegram_bot_api",
+            "winhttp",
+            "json"
+        ],
+        "title": "Telegram Bot",
+        "url": "",
+        "page": "personal_projects/telegram_bot/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "DeSmuME"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Nintendo DS"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A DeSmuME automation experiment for the Luigi poker minigame.",
+        "id": 34,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "desmume",
+            "nintendo_ds"
+        ],
+        "title": "Mario DS Poker Bot",
+        "url": "",
+        "page": "personal_projects/mario_ds_poker_bot/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Discord"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WinHTTP"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Windows session-event listener that reports lock and unlock events to Discord.",
+        "id": 35,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows",
+            "discord",
+            "winhttp"
+        ],
+        "title": "Windows Unlock Notify",
+        "url": "",
+        "page": "personal_projects/windows_unlock_notify/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Tuya Cloud"
+            },
+            {
+                "color": "badge-primary",
+                "name": "REST"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A reusable AutoHotkey wrapper for Tuya Cloud device operations.",
+        "id": 36,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "tuya_cloud",
+            "rest",
+            "json"
+        ],
+        "title": "Tuya4AHK",
+        "url": "",
+        "page": "personal_projects/tuya4ahk/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "VisualBoyAdvance"
+            },
+            {
+                "color": "badge-primary",
+                "name": "ImageSearch"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A VisualBoyAdvance screen-recognition experiment that watches for shiny encounters.",
+        "id": 37,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "visualboyadvance",
+            "imagesearch"
+        ],
+        "title": "Pokémon Gen III Shiny Hunting Bot",
+        "url": "",
+        "page": "personal_projects/pokemon_gen3_shiny_hunting_bot/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows GUI"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Interactive Fiction"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A scene-based desktop story with custom dialogue and interactive rooms.",
+        "id": 38,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows_gui",
+            "interactive_fiction"
+        ],
+        "title": "Visual Novel in AutoHotkey",
+        "url": "",
+        "page": "personal_projects/ahk_visual_novel/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows GUI"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Audio"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An Animal Crossing-themed desktop calendar that reveals surprises over December.",
+        "id": 39,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows_gui",
+            "json",
+            "audio"
+        ],
+        "title": "Animal Crossing Advent Calendar",
+        "url": "",
+        "page": "personal_projects/animal_crossing_advent_calendar/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows GUI"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JavaScript"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A socket demo that shares window movement with another desktop window or browser view.",
+        "id": 40,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "tcp",
+            "windows_gui",
+            "javascript"
+        ],
+        "title": "Connect Two Windows Together",
+        "url": "",
+        "page": "personal_projects/connected_windows/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Win32"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WebSocket"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JavaScript"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A live Windows CPU and memory dashboard built on AutoHotkey and WebSockets.",
+        "id": 41,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "win32",
+            "websocket",
+            "javascript"
+        ],
+        "title": "System Monitoring Tool Web",
+        "url": "",
+        "page": "personal_projects/system_monitoring_tool_web/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Overlay"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A live room map for the original Resident Evil 1 PC release.",
+        "id": 42,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows",
+            "game_overlay"
+        ],
+        "title": "Resident Evil 1 Real-Time Map",
+        "url": "",
+        "page": "personal_projects/re1_real_time_map/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "SSE"
+            },
+            {
+                "color": "badge-primary",
+                "name": "HTML"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Overlay"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A live inventory viewer with a desktop GUI and a browser-facing tracker variant.",
+        "id": 43,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "sse",
+            "html",
+            "game_overlay"
+        ],
+        "title": "Resident Evil 1 Real-Time Inventory",
+        "url": "",
+        "page": "personal_projects/re1_real_time_inventory/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Overlay"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Windows overlay that keeps Resident Evil 1 health visible during play.",
+        "id": 44,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows",
+            "game_overlay"
+        ],
+        "title": "Resident Evil 1 Health Overlay",
+        "url": "",
+        "page": "personal_projects/re1_health_overlay/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Twitch IRC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Chat Games"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A chat bot that runs a small Resident Evil-themed game through Twitch messages.",
+        "id": 45,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "twitch_irc",
+            "chat_games"
+        ],
+        "title": "Resident Evil Minigame Twitch Bot",
+        "url": "",
+        "page": "personal_projects/resident_evil_minigame_twitch_bot/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "HTTP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WebSocket"
+            },
+            {
+                "color": "badge-primary",
+                "name": "GDI+"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey desktop-sharing prototype with a browser client.",
+        "id": 46,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "http",
+            "websocket",
+            "gdi"
+        ],
+        "title": "AHK Web VNC",
+        "url": "",
+        "page": "personal_projects/ahk_web_vnc/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Bluetooth"
+            },
+            {
+                "color": "badge-primary",
+                "name": "AHKHID"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Raw Input"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Wiimote pairing helper and GUI for assigning buttons to Windows actions.",
+        "id": 47,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "bluetooth",
+            "ahkhid",
+            "raw_input"
+        ],
+        "title": "AHK Wiimote Remapper and Pair Tool",
+        "url": "",
+        "page": "personal_projects/ahk_wiimote_remapper/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Modding"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A desktop trainer experiment for a local copy of Nun Massacre.",
+        "id": 48,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows",
+            "game_modding"
+        ],
+        "title": "Creating a Game Trainer",
+        "url": "",
+        "page": "personal_projects/creating_a_game_trainer/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "DuckStation"
+            },
+            {
+                "color": "badge-primary",
+                "name": "PlayStation"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "AutoHotkey helpers for reading emulated PlayStation state from DuckStation.",
+        "id": 49,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "duckstation",
+            "playstation"
+        ],
+        "title": "DuckStation Memory Library",
+        "url": "",
+        "page": "personal_projects/duckstation_memory_lib/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Emulators"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey library that gives game tools a common interface to emulator memory.",
+        "id": 50,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "emulators",
+            "windows"
+        ],
+        "title": "EmuHook AutoHotkey",
+        "url": "",
+        "page": "personal_projects/emuhook_autohotkey/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Color"
+            },
+            {
+                "color": "badge-primary",
+                "name": "EmuHook"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An emulator companion that surfaces live Pokémon Crystal state during a run.",
+        "id": 51,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "game_boy_color",
+            "emuhook",
+            "json"
+        ],
+        "title": "Pokémon Crystal Speedrun Tool",
+        "url": "",
+        "page": "personal_projects/pokemon_crystal_speedrun_tool/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Advance"
+            },
+            {
+                "color": "badge-primary",
+                "name": "GDI+"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A live Wario Land 4 tracker with emulator reads, stage maps and debugging views.",
+        "id": 52,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "game_boy_advance",
+            "gdi"
+        ],
+        "title": "Wario Land 4 Speedrun Tool",
+        "url": "",
+        "page": "personal_projects/wario_land_4_speedrun_tool/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Speedrunning"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Resident Evil 1 speedrun timer that advances on configured room transitions.",
+        "id": 53,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "json",
+            "windows",
+            "speedrunning"
+        ],
+        "title": "AutoSplitter from Scratch in AutoHotkey",
+        "url": "",
+        "page": "personal_projects/ahk_autosplitter/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Godot"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WebSocket"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A pair of demos for exchanging messages between Godot and desktop scripts.",
+        "id": 54,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "godot",
+            "websocket",
+            "tcp"
+        ],
+        "title": "Godot and AutoHotkey over WebSockets and TCP",
+        "url": "",
+        "page": "personal_projects/godot_ahk_networking/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Godot"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey tracker that feeds emulated game state into a Godot overlay.",
+        "id": 55,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "godot",
+            "json",
+            "game_boy"
+        ],
+        "title": "Godot Game Overlay for Kirby’s Dream Land 2",
+        "url": "",
+        "page": "personal_projects/kirby_dream_land_2_godot_overlay/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-primary",
+                "name": "Java"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Spring Boot"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JNA"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Spring Boot prototype that exposes typed results from local Windows process memory.",
+        "id": 56,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "java",
+            "spring_boot",
+            "jna",
+            "windows"
+        ],
+        "title": "Java Spring Boot Memory API",
+        "url": "",
+        "page": "personal_projects/java_spring_boot_memory_api/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Websockify"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WebSocket"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A browser and AutoHotkey test harness for a WebSocket-to-TCP bridge.",
+        "id": 57,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "websockify",
+            "websocket",
+            "tcp"
+        ],
+        "title": "Websockify Integration Demo",
+        "url": "",
+        "page": "personal_projects/websockify_demo/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "VPN"
+            },
+            {
+                "color": "badge-primary",
+                "name": "SSH"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A series of AutoHotkey launchers that wrap a repeatable VPN and SSH workflow.",
+        "id": 58,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "vpn",
+            "ssh",
+            "windows"
+        ],
+        "title": "One-Click VPN in AutoHotkey",
+        "url": "",
+        "page": "personal_projects/ahk_one_click_vpn/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "7-Zip"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey batch tool that archives files based on their last modification date.",
+        "id": 59,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "7_zip",
+            "windows"
+        ],
+        "title": "Compress Files Older Than X Months",
+        "url": "",
+        "page": "personal_projects/compress_old_files/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "GDI+"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows GUI"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Face Detection"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Windows desktop face-detection experiment that draws rays between detected face locations.",
+        "id": 60,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "gdi",
+            "windows_gui",
+            "face_detection"
+        ],
+        "title": "Trace Faces",
+        "url": "",
+        "page": "personal_projects/trace_faces/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Color"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Emulators"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An emulator-based encounter monitor with single-instance and multi-instance versions.",
+        "id": 61,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "game_boy_color",
+            "emulators"
+        ],
+        "title": "Pokémon Crystal Shiny Hunting Bot",
+        "url": "",
+        "page": "personal_projects/pokemon_crystal_shiny_hunting_bot/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "HTTP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A small HTTP endpoint for experimenting with requests and responses from AutoHotkey.",
+        "id": 62,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "http",
+            "windows"
+        ],
+        "title": "Thanks API",
+        "url": "",
+        "page": "personal_projects/thanks_api/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Neutron"
+            },
+            {
+                "color": "badge-primary",
+                "name": "HTML"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Wake-on-LAN"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A desktop web panel for sending Wake-on-LAN requests from an AutoHotkey application.",
+        "id": 63,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "neutron",
+            "html",
+            "wake_on_lan"
+        ],
+        "title": "Wake on LAN Web in AutoHotkey",
+        "url": "",
+        "page": "personal_projects/wake_on_lan_desktop_web/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TightVNC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey launcher for a repeatable TightVNC setup on Windows.",
+        "id": 64,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "tightvnc",
+            "windows"
+        ],
+        "title": "One-Click VNC",
+        "url": "",
+        "page": "personal_projects/one_click_vnc/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows GUI"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Sockets"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A native Windows chat client with multiple prototypes for messaging and file exchange.",
+        "id": 65,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows_gui",
+            "sockets"
+        ],
+        "title": "AutoHotkey Messenger",
+        "url": "",
+        "page": "personal_projects/autohotkey_messenger/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows GUI"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A client-server card game prototype built with AutoHotkey GUIs and sockets.",
+        "id": 66,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "tcp",
+            "json",
+            "windows_gui"
+        ],
+        "title": "Piou Piou Multiplayer Card Game",
+        "url": "",
+        "page": "personal_projects/piou_piou_multiplayer/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Godot"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Godot radar driven by live position data from a local Resident Evil 1 session.",
+        "id": 67,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "godot",
+            "tcp",
+            "json"
+        ],
+        "title": "Resident Evil 1 Real-Time Radar Minimap",
+        "url": "",
+        "page": "personal_projects/re1_radar_minimap/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Advance"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Emulators"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Probability"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A live emulator tracker paired with encounter odds and soft-reset calculations.",
+        "id": 68,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "game_boy_advance",
+            "emulators",
+            "probability"
+        ],
+        "title": "Pokémon FireRed Tracker and Shiny Hunt Calculator",
+        "url": "",
+        "page": "personal_projects/pokemon_fire_red_tracker/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Advance"
+            },
+            {
+                "color": "badge-primary",
+                "name": "HTML"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A project that connects a Spinda spot pattern with its Gen III personality value and shiny status.",
+        "id": 69,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "game_boy_advance",
+            "html"
+        ],
+        "title": "Pokémon Gen III Spinda Generator and Shiny Preview",
+        "url": "",
+        "page": "personal_projects/pokemon_spinda_generator/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Emulators"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Animated GIF"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An emulator-driven overlay that displays animated Pokémon sprites based on battle state.",
+        "id": 70,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "emulators",
+            "animated_gif"
+        ],
+        "title": "Pokémon Gen II and III 3D Visualizer",
+        "url": "",
+        "page": "personal_projects/pokemon_3d_visualizer/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Advance"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Touch Input"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A two-player Wario Land 4 map experiment that combines TCP and touch input.",
+        "id": 71,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "tcp",
+            "game_boy_advance",
+            "touch_input"
+        ],
+        "title": "Wario Land 4 Multiplayer and Touch Screen",
+        "url": "",
+        "page": "personal_projects/wario_land_4_multiplayer_touch/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Advance"
+            },
+            {
+                "color": "badge-primary",
+                "name": "mGBA"
+            },
+            {
+                "color": "badge-primary",
+                "name": "VisualBoyAdvance"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An emulator experiment that applies a selected Spinda personality value to a local encounter.",
+        "id": 72,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "game_boy_advance",
+            "mgba",
+            "visualboyadvance"
+        ],
+        "title": "Pokémon Spinda Injector",
+        "url": "",
+        "page": "personal_projects/pokemon_spinda_injector/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "XInput"
+            },
+            {
+                "color": "badge-primary",
+                "name": "DirectInput"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A set of Windows input viewers for inspecting buttons and axes through both controller APIs.",
+        "id": 73,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "xinput",
+            "directinput",
+            "windows"
+        ],
+        "title": "Gamepad Viewer (XInput and DirectInput)",
+        "url": "",
+        "page": "personal_projects/gamepad_viewer/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Godot"
+            },
+            {
+                "color": "badge-primary",
+                "name": "GDScript"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey-to-Godot alert that turns an incoming Pokémon capture event into an animated scene.",
+        "id": 74,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "godot",
+            "gdscript",
+            "json"
+        ],
+        "title": "Pokémon Catch Interceptor in Godot",
+        "url": "",
+        "page": "personal_projects/pokemon_catch_interceptor/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WMI"
+            },
+            {
+                "color": "badge-primary",
+                "name": "USB"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey Windows utility that watches for an authorized USB device identifier.",
+        "id": 75,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows",
+            "wmi",
+            "usb"
+        ],
+        "title": "USBLock",
+        "url": "",
+        "page": "personal_projects/usblock/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "OBS Studio"
+            },
+            {
+                "color": "badge-primary",
+                "name": "OBS WebSocket"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey panel for inspecting and controlling audio inputs through OBS WebSocket.",
+        "id": 76,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "obs_studio",
+            "obs_websocket"
+        ],
+        "title": "OBS Remote Sound Panel",
+        "url": "",
+        "page": "personal_projects/obs_remote_sound_panel/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Wii Balance Board"
+            },
+            {
+                "color": "badge-primary",
+                "name": "AHKHID"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Raw Input"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey monitor for Wii Balance Board readings and calibration.",
+        "id": 77,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "wii_balance_board",
+            "ahkhid",
+            "raw_input"
+        ],
+        "title": "Wii Balance Board Control",
+        "url": "",
+        "page": "personal_projects/wii_balance_board_control/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Color"
+            },
+            {
+                "color": "badge-primary",
+                "name": "EmuHook"
+            },
+            {
+                "color": "badge-primary",
+                "name": "XInput"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey bridge that maps emulated rumble events to a Windows XInput controller.",
+        "id": 78,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "game_boy_color",
+            "emuhook",
+            "xinput"
+        ],
+        "title": "Game Boy Color Rumble for Emulators",
+        "url": "",
+        "page": "personal_projects/gbc_emulator_rumble/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-primary",
+                "name": "Java"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Spring Boot"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Emulators"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Java build of EmuHook with emulator discovery and memory utilities packaged as a Spring Boot application.",
+        "id": 79,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "java",
+            "spring_boot",
+            "emulators",
+            "windows"
+        ],
+        "title": "EmuHook Java",
+        "url": "",
+        "page": "personal_projects/emuhook_java/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Monitor Controls"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Windows utility that adjusts monitor brightness based on the active application.",
+        "id": 80,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows",
+            "monitor_controls",
+            "json"
+        ],
+        "title": "FireFlyFy",
+        "url": "",
+        "page": "personal_projects/fireflyfy/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "IRC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Neutron"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WebSocket"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "IRC client prototypes for an AutoHotkey desktop window and a WebSocket browser view.",
+        "id": 81,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "irc",
+            "neutron",
+            "websocket"
+        ],
+        "title": "IRC Desktop and Web Clients",
+        "url": "",
+        "page": "personal_projects/irc_desktop_web_clients/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "IRC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Color"
+            },
+            {
+                "color": "badge-primary",
+                "name": "EmuHook"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Pokémon Crystal experiment bridging chat messages into an emulator-backed Pokégear view.",
+        "id": 82,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "irc",
+            "game_boy_color",
+            "emuhook"
+        ],
+        "title": "Twitch Chat Inside a Game Boy Game",
+        "url": "",
+        "page": "personal_projects/game_boy_twitch_chat/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-primary",
+                "name": "Godot"
+            },
+            {
+                "color": "badge-primary",
+                "name": "GDScript"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Godot client for the LibreDeck macro server with configurable button layouts.",
+        "id": 83,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "godot",
+            "gdscript",
+            "tcp",
+            "json"
+        ],
+        "title": "LibreDeck in Godot",
+        "url": "",
+        "page": "personal_projects/libredeck_godot/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Bluetooth"
+            },
+            {
+                "color": "badge-primary",
+                "name": "HID"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Wii Remote"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey HID library and example suite for Wii Remote sensors and extensions.",
+        "id": 84,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "bluetooth",
+            "hid",
+            "wii_remote"
+        ],
+        "title": "Wiimote Sensor and Peripheral Library",
+        "url": "",
+        "page": "personal_projects/wiimote_sensor_library/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Resident Evil 2"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A video showcase of a custom achievement system for Resident Evil 2.",
+        "id": 85,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "resident_evil_2"
+        ],
+        "title": "Resident Evil 2 Achievement System",
+        "url": "https://www.youtube.com/watch?v=IK_mhlc3ncU",
+        "page": ""
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Licensing"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey licensing service that validates serials over TCP against a hardware fingerprint.",
+        "id": 86,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "tcp",
+            "windows",
+            "licensing"
+        ],
+        "title": "TCP License Server with HWID Validation",
+        "url": "",
+        "page": "personal_projects/tcp_license_server/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Resident Evil 1"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Tuya Cloud"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Wi-Fi"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Resident Evil 1 ambient health indicator that maps the game’s health state to a Tuya light.",
+        "id": 87,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "resident_evil_1",
+            "tuya_cloud",
+            "wi_fi"
+        ],
+        "title": "Resident Evil Tuya Light Health Meter",
+        "url": "",
+        "page": "personal_projects/resident_evil_tuya_health_meter/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "EmuHook"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Game Boy Color"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Pokémon Crystal research toolkit that turns live emulator state into a set of views for exploring the game.",
+        "id": 88,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "emuhook",
+            "game_boy_color",
+            "json"
+        ],
+        "title": "Pokémon Meets Big Data",
+        "url": "",
+        "page": "personal_projects/pokemon_meets_big_data/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-primary",
+                "name": "HTML"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JavaScript"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WebSocket"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Go"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An OBS browser overlay for Wario Land 4 progress, driven by JSON over WebSockets.",
+        "id": 89,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "html",
+            "javascript",
+            "websocket",
+            "go"
+        ],
+        "title": "Wario Land 4 WebSocket Overlay",
+        "url": "",
+        "page": "personal_projects/wario_land_4_websocket_overlay/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WinHTTP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Webhooks"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey notification library with a small public webhook adapter in SSH Tunnel Manager.",
+        "id": 90,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "winhttp",
+            "webhooks",
+            "json"
+        ],
+        "title": "AutoHotkey Notifications Library",
+        "url": "",
+        "page": "personal_projects/ahk_notifications_library/article.html"
     }
 ]

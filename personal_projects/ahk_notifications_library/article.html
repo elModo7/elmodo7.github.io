@@ -1,0 +1,48 @@
+<div class="cl-preview-section mb-4">
+    <h1>AutoHotkey Notifications Library</h1>
+    <p><em>An AutoHotkey notification library with a small public webhook adapter in SSH Tunnel Manager.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-bell" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / WinHTTP / Webhooks / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>I wrote this library to send application events to external messaging services. SSH Tunnel Manager includes an example of how a desktop application can call the notification helpers from its own event handling.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Public entry point</h3>
+    <p><code>sendNotifications</code> is the thin routing function included in SSH Tunnel Manager. It selects a configured destination and delegates delivery to one of the service functions. This keeps the application event separate from the details of the messaging service.</p>
+    <h3>Service-specific delivery</h3>
+    <p>The public file provides <code>SendDiscordMessage</code>, <code>SendPushMessage</code>, and <code>SendTelegramMessage</code>. The helpers use WinHTTP and form the request expected by their service. Discord uses a JSON webhook payload, while the channel functions otherwise manage the differing HTTP methods, headers, and body formats.</p>
+    <h3>Scope of the public copy</h3>
+    <p>The archived SSH Tunnel Manager source contains a heavily reduced adapter with just the routing and delivery helpers used by that application. The full notification library is currently private.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Choose one of the notification services supported by the public adapter.</li>
+        <li>Send a test message to a destination you control.</li>
+        <li>Verify that the destination receives the text sent by the application.</li>
+    </ol>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Source Code</h2>
+    <ul>
+        <li><a href="https://github.com/elModo7/SSH_Tunnel_Manager/blob/main/lib/webhook_notify.ahk" target="_blank" rel="noopener noreferrer">Public webhook_notify.ahk example</a></li>
+        <li><a href="https://github.com/elModo7/SSH_Tunnel_Manager" target="_blank" rel="noopener noreferrer">SSH Tunnel Manager</a></li>
+    </ul>
+</div>

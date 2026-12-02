@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon Spinda Injector</h1>
+    <p><em>An emulator experiment that applies a selected Spinda personality value to a local encounter.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Game Boy Advance / mGBA / VisualBoyAdvance</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Receiving the generated value</h3>
+    <p><code>Spinda Generator Encounter.ahk</code> includes <code>Socket.ahk</code> and registers accept and receive callbacks for the desktop side of the painter workflow. The received personality value is the handoff between the generator and the emulator-facing script.</p>
+    <h3>Finding the intended session</h3>
+    <p>The emulator chooser and <code>gba_mem</code> helper establish which local emulator instance supplies the game state. The script also loads <code>vSync</code> and <code>CustomFont</code> for the companion application's timing and presentation. The painter can remain independent of emulator selection.</p>
+    <h3>Applying and checking the result</h3>
+    <p>The game adapter is responsible for applying the selected value to the local encounter. The important check is whether the next rendered encounter matches the selected pattern. Transport success only confirms the script received a value, which is a separate observation from the in-game result.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Use a disposable local emulator session.</li>
+        <li>Choose a test pattern and apply it through the original script.</li>
+        <li>Compare the encounter's displayed spots with the pattern chosen in the painter.</li>
+    </ol>
+</div>

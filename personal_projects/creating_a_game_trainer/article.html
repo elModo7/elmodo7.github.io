@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Creating a Game Trainer</h1>
+    <p><em>A desktop trainer experiment for a local copy of Nun Massacre.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows / Game Modding</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Trainer and memory helper</h3>
+    <p>The trainer includes <code>Memory.ahk</code> rather than embedding each Windows process call in its GUI. The helper owns the lifetime of the process handle and provides integer, decimal, and pointer reads. The trainer adds game-specific interpretation and a pointer resolver above that interface.</p>
+    <h3>UI-driven state</h3>
+    <p>AutoHotkey checkboxes select behavior, and <code>UpdateMemory</code> is the periodic update loop. The UI can keep the requested state separate from values obtained from the game. This is important if the game temporarily stops supplying the expected state, such as during loading.</p>
+    <h3>Research and runtime</h3>
+    <p>The accompanying research table is a development artifact for the local game build. The running trainer uses its own helper and update loop. The documented behavior depends on the original supported build because the script assumes the process and interpreted data have the layout it was written for.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the matching game build in a local test session.</li>
+        <li>Start the trainer separately and check that it recognizes the game.</li>
+        <li>Compare a displayed state against the game before relying on any control.</li>
+    </ol>
+</div>

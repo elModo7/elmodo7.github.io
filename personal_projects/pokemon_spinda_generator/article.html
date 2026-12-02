@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon Gen III Spinda Generator and Shiny Preview</h1>
+    <p><em>A project that connects a Spinda spot pattern with its Gen III personality value and shiny status.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-paint-brush" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Game Boy Advance / HTML</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Pattern representation</h3>
+    <p>The HTML painter is the visual part of the project. Its output is a Gen III personality value, which represents the arrangement of Spinda's spots. Keeping this input as a value allows the painter and game-facing script to exchange a small piece of data rather than transferring an image.</p>
+    <h3>Calculating shiny compatibility</h3>
+    <p>The AutoHotkey helper <code>FindShinyPID</code> works with trainer and secret identifiers. Another helper in the encounter script resolves a trainer-side value for a chosen personality value. These are separate calculations because a pattern can be selected before the shiny condition for a specific trainer is evaluated.</p>
+    <h3>Boundary with the emulator</h3>
+    <p>The encounter script has an AutoHotkey socket receiver and an emulator adapter. The generator side supplies a value and the adapter is responsible for a local game session. The calculation and the visual pattern are meaningful on their own, even when the local emulator is not attached.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Choose a spot pattern in the painter.</li>
+        <li>Compare the associated personality value with a known test case.</li>
+        <li>Check whether the same value meets the shiny condition for a test trainer.</li>
+    </ol>
+</div>

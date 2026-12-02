@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Twitch Crowd Control for Resident Evil 1</h1>
+    <p><em>An AutoHotkey bridge between a Twitch chat bot and a local Resident Evil 1 session.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-broadcast-tower" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Twitch IRC / Windows / Game Modding</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Process boundaries</h3>
+    <p><code>Bot.ahk</code> includes <code>WS2.ahk</code> and <code>LibCon.ahk</code> for Twitch IRC and the console. It loads <code>Commands.ahk</code> and the RE1 adapter into the same AutoHotkey process. The game itself is separate. Only the adapter needs to know how to identify the local game and interpret its state.</p>
+    <h3>Commands and timed effects</h3>
+    <p><code>InterpretarComando</code> routes a chat command to the corresponding game action. Different timers control short-lived effects and their cleanup. The adapter checks state such as room transitions and cutscenes, and keeps game-state operations in helpers such as <code>refrescarInventario</code>.</p>
+    <h3>Feedback and game compatibility</h3>
+    <p>The on-screen notification has show and hide handlers of its own. This separates feedback timing from the duration of a game effect. Different game builds can expose different state layouts, which is why version-specific knowledge stays in the adapter and the IRC side can run independently.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the game and its overlay in a private test session.</li>
+        <li>Send a supported interaction through the bot.</li>
+        <li>Compare the resulting game state with the overlay before using the integration on stream.</li>
+    </ol>
+</div>

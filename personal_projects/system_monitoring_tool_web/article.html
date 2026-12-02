@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>System Monitoring Tool Web</h1>
+    <p><em>A live Windows CPU and memory dashboard built on AutoHotkey and WebSockets.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-tachometer-alt" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Win32 / WebSocket / JavaScript</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Win32 sampling layer</h3>
+    <p>The AutoHotkey timer calls helpers for CPU, memory, and network information. CPU utilization comes from the difference between samples of <code>GetSystemTimes</code>. Memory uses <code>GlobalMemoryStatusEx</code>. Network helpers query interface counters through the Windows IP Helper API.</p>
+    <h3>TCP to WebSocket bridge</h3>
+    <p>The sampler exposes a TCP socket and uses its send-text path for samples. The demo uses Websockify between that TCP service and the browser. The browser connects via WebSocket, so the native sampler can keep using its existing socket wrapper without implementing browser framing.</p>
+    <h3>Rendering each sample</h3>
+    <p>The dashboard uses JavaScript, the jQuery Knob gauge and Flot charts to turn samples into indicators. The browser receives the values and handles plotting. The Windows process owns the platform-specific measurements and can keep collecting them without referencing a particular visual layout.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the sampler and open the dashboard in a browser.</li>
+        <li>Run a short local workload and observe how the CPU reading changes.</li>
+        <li>Stop the workload and compare how quickly the CPU and memory indicators settle.</li>
+    </ol>
+</div>

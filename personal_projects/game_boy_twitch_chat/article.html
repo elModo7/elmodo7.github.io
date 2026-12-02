@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Twitch Chat Inside a Game Boy Game</h1>
+    <p><em>A Pokémon Crystal experiment bridging chat messages into an emulator-backed Pokégear view.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-comments" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / IRC / Game Boy Color / EmuHook</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>IRC to handheld text</h3>
+    <p>The AutoHotkey bridge includes <code>IRC</code>, <code>Socket</code>, and <code>EmuHook</code>. It processes the incoming text in the desktop process. Helpers remove accents, pad and split lines, and map characters into the representation expected by the target Game Boy view.</p>
+    <h3>Maintaining a viewport</h3>
+    <p>The script keeps a small scrolling text buffer. <code>PushBottom_ScrollUp</code> adds a new line in display order. This matters because the target view shows a fixed number of columns and rows, so a chat line cannot simply be forwarded as unbounded text.</p>
+    <h3>Choosing when to display</h3>
+    <p>A separate timer checks whether the Pokégear phone view is selected and schedules refreshes. The bridge can keep receiving messages while the game is on another screen. Emulator access and screen selection stay in the local bridge, while the game renders the supplied text.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Run a local emulator session with the matching game view.</li>
+        <li>Send a short test message through the chat bridge.</li>
+        <li>Compare its characters and spacing with what appears in the Pokégear display.</li>
+    </ol>
+</div>

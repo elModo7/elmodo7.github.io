@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>USBLock</h1>
+    <p><em>An AutoHotkey Windows utility that watches for an authorized USB device identifier.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-usb" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows / WMI / USB</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Device detection</h3>
+    <p>The script handles <code>WM_DEVICECHANGE</code> and queries Windows Plug and Play device records through WMI. <code>checkHwIdBlock</code> compares what is present with the configured device ID. The distinction between a device-change notification and a device query helps avoid acting solely on the arrival of any USB device.</p>
+    <h3>Policy and feedback</h3>
+    <p>The device check feeds the utility's local policy about whether the workstation should remain available. The project keeps the device list and user-facing feedback in AutoHotkey GUI code. Timers manage when the lock state is checked and when status windows are removed.</p>
+    <h3>Lifecycle and dependencies</h3>
+    <p>Windows owns hardware enumeration and workstation locking. The script ties those services to one configured device and responds to removal or return. During local testing, the device query, the on-screen feedback and restoration of the session are separate outcomes to verify.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Use a disposable or recoverable Windows test session.</li>
+        <li>Observe how the device check responds to the configured accessory and a different USB device.</li>
+        <li>Check the lock behavior and recovery path before using the utility in a regular session.</li>
+    </ol>
+</div>

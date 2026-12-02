@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>FireFlyFy</h1>
+    <p><em>A Windows utility that adjusts monitor brightness based on the active application.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows / Monitor Controls / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Observing the foreground application</h3>
+    <p>A <code>checkCurrentApp</code> timer feeds window changes into <code>detectWindowChanged</code>. The active window identifies the process whose settings apply. A change in that identity prompts a profile decision, rather than assuming one global screen setting fits every application.</p>
+    <h3>Profiles and display helpers</h3>
+    <p>The main script loads <code>cJSON</code> for its application settings and includes helpers for the screen and Windows Night Light. Those helpers sit below the profile workflow. The foreground watcher selects a preference while the display code applies it.</p>
+    <h3>Auxiliary presentation</h3>
+    <p>The code also has GDI+ drawing for a night filter or mouse-following visual effect and an <code>i18n</code> include for interface strings. The filter lifecycle has its own enable and cleanup routines, separate from detecting which process is active.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Create profiles for two applications with visibly different brightness levels.</li>
+        <li>Switch between the applications and observe the changes.</li>
+        <li>Check how a window with no matching profile is handled.</li>
+    </ol>
+</div>

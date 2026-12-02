@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Mario DS Poker Bot</h1>
+    <p><em>A DeSmuME automation experiment for the Luigi poker minigame.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / DeSmuME / Nintendo DS</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Visual input</h3>
+    <p><code>ShinsImageScanClass</code> scans the emulator image against card references selected by <code>setCardsImgPath</code>. The script stores counters for recognized cards and has a reset routine so observations from a previous hand do not affect the current one.</p>
+    <h3>Decision and input layers</h3>
+    <p>The <code>automateLoop</code> timer checks the visible game on a regular interval. The decision logic produces a set of discard positions. A separate click helper uses the window layout to translate those selections into DeSmuME touchscreen clicks.</p>
+    <h3>Debug rendering</h3>
+    <p><code>ShinsOverlayClass</code> draws lines or indicators over the emulator. These marks make it possible to distinguish a recognition problem from a wrong click or a decision the script made intentionally. The overlay and input action both depend on a stable window size and scaling.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the poker minigame in the expected DeSmuME layout.</li>
+        <li>Watch how the script groups and selects cards during a hand.</li>
+        <li>Compare the discarded positions with the actual hand shown by the emulator.</li>
+    </ol>
+</div>

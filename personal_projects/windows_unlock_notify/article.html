@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Windows Unlock Notify</h1>
+    <p><em>A Windows session-event listener that reports lock and unlock events to Discord.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-bell" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows / Discord / WinHTTP</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Receiving session events</h3>
+    <p>The script calls the Windows session-notification API and handles <code>WM_WTSSESSION_CHANGE</code> in AutoHotkey. The message distinguishes a session lock from an unlock. Windows delivers the event, so the script does not have to infer the workstation state from a screen capture or keyboard activity.</p>
+    <h3>Formatting and delivery</h3>
+    <p>The callback selects the event text and passes that to <code>SendDiscordMessage</code>. This helper creates a JSON payload and submits it using WinHTTP. The only external service in this flow is the configured Discord webhook.</p>
+    <h3>Operational behavior</h3>
+    <p>The Windows message and the HTTPS request have separate failure modes. If the OS callback fires but the channel receives nothing, delivery is the layer to investigate. The listener needs to remain running in the Windows session for the OS to deliver future notifications.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Configure a private test webhook for a workstation you administer.</li>
+        <li>Lock and unlock the session while the listener is running.</li>
+        <li>Confirm the two notifications arrive in the expected order.</li>
+    </ol>
+</div>

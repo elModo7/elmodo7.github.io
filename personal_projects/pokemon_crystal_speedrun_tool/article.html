@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon Crystal Speedrun Tool</h1>
+    <p><em>An emulator companion that surfaces live Pokémon Crystal state during a run.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-stopwatch" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Game Boy Color / EmuHook / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>From emulator to desktop views</h3>
+    <p>The entry point includes <code>gba_mem</code> for emulator access and <code>pokecrystal</code> for game-specific decoding. It has separate timers for the primary display and auxiliary tools. The desktop GUIs can use decoded state without needing to know which supported emulator supplies it.</p>
+    <h3>Building a snapshot</h3>
+    <p>The SSE variant builds a snapshot of the decoded state and augments it with presentation metadata such as Pokémon types, status icons, or badge assets. The <code>JSON</code> and <code>deepCopy</code> helpers support serialization and working with data copies in the application.</p>
+    <h3>Publishing changes</h3>
+    <p>The browser-facing variant contains its own HTTP and SSE handlers. <code>SrtSse_PublishChangedEvents</code> compares what is available to publish and pushes events to clients on the stream. Maintenance and connection cleanup live in the server layer, away from the emulator polling code.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Launch Pokémon Crystal with one of the supported emulator setups.</li>
+        <li>Open the tracker and check a known value such as the badge count.</li>
+        <li>Compare the tracker display before and after a state change during the run.</li>
+    </ol>
+</div>

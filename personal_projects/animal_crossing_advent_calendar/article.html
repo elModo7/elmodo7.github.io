@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Animal Crossing Advent Calendar</h1>
+    <p><em>An Animal Crossing-themed desktop calendar that reveals surprises over December.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-calendar-alt" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows GUI / JSON / Audio</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Resources and local state</h3>
+    <p>The main script loads its resources and reads local JSON. The archive includes a reset helper for the local game data, which makes the saved state an input that can be reset independently of the GUI or the packaged visual assets.</p>
+    <h3>Desktop presentation</h3>
+    <p><code>CustomFont</code> supports the calendar's typography. The main script binds the calendar interaction to its AutoHotkey GUI and delegates shared behavior to a functions include. The selected day becomes the input to the reveal rather than requiring a separate application window for each entry.</p>
+    <h3>Independent audio timing</h3>
+    <p>The code includes <code>DirectSound</code> and uses a background-music timer alongside direct sound playback. Audio can continue or change at its own cadence while the user moves through the calendar. The reset script targets local data rather than the audio or display layer.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the calendar and select an available day.</li>
+        <li>Check the reveal and its audio feedback.</li>
+        <li>Use a separate test copy to check the reset behavior.</li>
+    </ol>
+</div>

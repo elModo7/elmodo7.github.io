@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Trace Faces</h1>
+    <p><em>A Windows desktop face-detection experiment that draws rays between detected face locations.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-draw-polygon" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / GDI+ / Windows GUI / Face Detection</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>In-memory frame path</h3>
+    <p>The timer captures the desktop through <code>Gdip.ahk</code> and converts the bitmap through a handle and random-access stream for the Windows face detector. This variant keeps the capture-to-detector handoff in memory. GDI+ images have a separate disposal step once their data has been handed off.</p>
+    <h3>Detection adapter</h3>
+    <p><code>facedetectFromMemory</code> wraps the detector and uses <code>WaitForAsync</code> to obtain an asynchronous result. The detector produces face regions. The AutoHotkey side retains the results and decides how to present them, leaving detection and geometry rendering separate.</p>
+    <h3>Layered rendering</h3>
+    <p><code>LayeredWindowsClass.ahk</code> provides the overlay surface. The draw code uses GDI+ for rounded face markers and connecting lines. Because the overlay is a separate window, there is no need to change the source application's image to display the detections.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open a local test image with consented faces.</li>
+        <li>Compare the rectangles with the visible faces and observe where the rays are drawn.</li>
+        <li>Move the image and confirm the overlay follows the updated positions.</li>
+    </ol>
+</div>

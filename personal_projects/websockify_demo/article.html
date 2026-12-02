@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Websockify Integration Demo</h1>
+    <p><em>A browser and AutoHotkey test harness for a WebSocket-to-TCP bridge.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-exchange-alt" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Websockify / WebSocket / TCP</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Process layout</h3>
+    <p>The demo contains three independently running pieces. An HTML test page opens the WebSocket, Websockify bridges it to a TCP connection, and <code>Server.ahk</code> accepts that connection using the AutoHotkey <code>Socket</code> include.</p>
+    <h3>Protocol boundary</h3>
+    <p>Websockify interprets WebSocket framing and forwards application data across the TCP connection. The AutoHotkey server receives that data through its accept and receive callbacks. The JavaScript <code>ws_send</code> helper can send a test message without needing to understand how the native service reads its socket.</p>
+    <h3>Debugging each side</h3>
+    <p>A TCP server callback and an incoming message in the page correspond to different points in the pipeline. That makes the harness useful for locating a missing update at the browser, bridge, or server boundary rather than treating the three processes as a single application.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Run the sample server and proxy on a local test machine.</li>
+        <li>Open the browser page and send a short message.</li>
+        <li>Check the message reaches the TCP server and that a response can return to the page.</li>
+    </ol>
+</div>

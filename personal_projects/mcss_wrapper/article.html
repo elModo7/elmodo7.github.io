@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>MCSS Wrapper</h1>
+    <p><em>A Twitch chat bridge for administering Minecraft servers through MC Server Soft.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-server" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Minecraft / Twitch IRC / REST</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>IRC and command dispatch</h3>
+    <p><code>Bot.ahk</code> uses the <code>WS2</code> socket wrapper for asynchronous IRC input and output and <code>LibCon</code> for the local console. <code>HandleData</code> and <code>ReadIRC</code> deal with network input. Once a message is available as IRC text, <code>Commands.ahk</code> decides whether it represents a command the bot understands.</p>
+    <h3>Authorization and the MCSS adapter</h3>
+    <p><code>loadOperators</code> and <code>isOperator</code> are in the command layer, alongside the different error replies. <code>MCSS_API</code> owns the HTTP boundary. Its WinHTTP helper exposes operations for listing servers, reading status or console output, sending commands and requesting backups. The bot can work with MCSS server records without knowing how each operation is sent.</p>
+    <h3>Data flow</h3>
+    <p>A chat message passes through the IRC reader, then through the command and operator checks. An accepted operation goes to the MCSS adapter. The bot uses the result to answer in chat or diagnose a failure in its console. JSON handling belongs to the API side of that path.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Connect the bot to a test channel and point it at a Minecraft instance you administer.</li>
+        <li>List the servers through the wrapper and check that the intended instance appears.</li>
+        <li>Try a harmless command on that instance and verify the outcome in the server console.</li>
+    </ol>
+</div>

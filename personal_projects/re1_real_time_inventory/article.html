@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Resident Evil 1 Real-Time Inventory</h1>
+    <p><em>A live inventory viewer with a desktop GUI and a browser-facing tracker variant.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-boxes" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / SSE / HTML / Game Overlay</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Reading and recovering game state</h3>
+    <p>The SSE variant polls inventory with <code>readMem</code>. It uses separate player checks and a periodic base-address recovery routine. Inventory sampling can therefore run on a shorter interval while the information needed to identify or reconnect to the local game is maintained independently.</p>
+    <h3>Serialization and transport</h3>
+    <p>The AutoHotkey entry point uses <code>cJSON</code> and includes <code>progressServer</code>. The local game read becomes application data before the server publishes it. The browser uses <code>EventSource</code>, an open server-to-client stream suited to a display that only needs to receive updates.</p>
+    <h3>Desktop and web rendering</h3>
+    <p>The desktop inventory GUI and the browser <code>render</code> function each interpret the inventory for their own interface. Game access stays in AutoHotkey. The browser view can be positioned separately without needing access to the game process.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the viewer alongside the supported game.</li>
+        <li>Pick up or move an item and compare the updated slot with the game inventory.</li>
+        <li>Open the browser view separately to confirm the same change reaches it.</li>
+    </ol>
+</div>

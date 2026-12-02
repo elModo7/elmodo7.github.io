@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Resident Evil 1 Real-Time Radar Minimap</h1>
+    <p><em>A Godot radar driven by live position data from a local Resident Evil 1 session.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-compass" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Godot / TCP / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Native position source</h3>
+    <p><code>Real Time Positions.ahk</code> reads local room and entity state, then uses its JSON and Socket helpers to publish data. The game-specific reader is the only layer that needs access to the game process. The renderer works with room and coordinate observations from the resulting stream.</p>
+    <h3>Godot client boundary</h3>
+    <p>A <code>StreamPeerTCP</code> script connects and reports connection and data events. The minimap scene handles those notifications and has its own delayed connection path. In this arrangement, a connection error affects the presentation feed without changing how the AutoHotkey source reads the game.</p>
+    <h3>Rendering entities</h3>
+    <p>The Godot project has distinct scenes for the player, enemies, and other markers. The minimap manages object removal and local input such as zoom. Those visual concerns are separate from collecting or transporting positions, so they can be changed without touching the native reader.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the supported local game and the position reader.</li>
+        <li>Open the minimap and check that the player marker moves with the game.</li>
+        <li>Cross into another room and compare the updated markers with what is visible in the game.</li>
+    </ol>
+</div>

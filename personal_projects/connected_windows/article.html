@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Connect Two Windows Together</h1>
+    <p><em>A socket demo that shares window movement with another desktop window or browser view.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-window-restore" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / TCP / Windows GUI / JavaScript</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Native window event sources</h3>
+    <p>The two AutoHotkey programs listen for Windows mouse move and button messages. Their message monitors capture positions associated with dragging. Each process owns its own GUI and its own copy of the input handling, so an input event has to cross the socket boundary before the other view can react.</p>
+    <h3>Transport and rendering</h3>
+    <p>The server and native client use <code>SocketTCP</code> with receive callbacks. <code>ShinsOverlayClass</code> renders the traces in the native variants. The archive also includes an HTML example that uses a browser WebSocket, letting the same interaction idea be tried with a different client runtime.</p>
+    <h3>Coordinate ownership</h3>
+    <p>Positions originate at the input window, while the receiving view decides how to draw them. The protocol is the connection between those two responsibilities. Separating them makes it possible to diagnose whether a wrong trace came from the reported position, transport, or drawing.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the server and one of the supplied clients.</li>
+        <li>Move the source window and watch the receiver update.</li>
+        <li>Compare how the native and browser clients represent the same movement.</li>
+    </ol>
+</div>

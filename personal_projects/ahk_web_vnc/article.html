@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>AHK Web VNC</h1>
+    <p><em>An AutoHotkey desktop-sharing prototype with a browser client.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-desktop" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / HTTP / WebSocket / GDI+</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Browser and native services</h3>
+    <p>The AutoHotkey launcher uses <code>AHKhttp</code> and <code>AHKsock</code> to host the browser interface and manage its web-facing connection. A separate <code>socket_backend.ahk</code> uses the <code>Socket</code> library for native TCP events. This lets browser presentation and Windows desktop interaction evolve separately.</p>
+    <h3>Screen frames</h3>
+    <p>The backend initializes the project's custom GDI+ library. It captures a bitmap, can crop the image, and encodes a PNG frame for transmission as a Base64 data URL. Bitmap disposal and GDI+ shutdown are part of the backend's resource lifecycle, which matters when capturing many frames in the same process.</p>
+    <h3>Input direction</h3>
+    <p>Screen data goes from the host to the viewer. Pointer events travel in the opposite direction and are applied by the desktop backend. Each direction has different data and timing requirements, despite sharing the same browser session. This architecture was used as a desktop-sharing prototype.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the server on a test desktop you control.</li>
+        <li>Open the viewer locally and confirm that the screen updates.</li>
+        <li>Use a harmless pointer action to check that the client and host agree on its position.</li>
+    </ol>
+</div>

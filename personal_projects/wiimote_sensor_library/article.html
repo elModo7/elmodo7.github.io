@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Wiimote Sensor and Peripheral Library</h1>
+    <p><em>An AutoHotkey HID library and example suite for Wii Remote sensors and extensions.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Bluetooth / HID / Wii Remote</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Discovery and report dispatch</h3>
+    <p><code>WiiHID.ahk</code> uses <code>AHKHID</code> to enumerate Wii Remotes and Balance Boards. It registers for Windows Raw Input and dispatches incoming reports to the relevant device. A device object owns its connection and preferences, while the dispatch path routes input to that object.</p>
+    <h3>Extensions and feedback</h3>
+    <p>The library has routines for detecting extension types and selecting reporting modes. It also has HID output routines for LEDs, vibration, and speaker control. Incoming sensor reports and outgoing feedback share a device handle but follow different calls.</p>
+    <h3>Consuming device events</h3>
+    <p>The example defines separate callbacks for the Wii Remote, guitar, and Balance Board. Applications can consume normalized updates while the library manages the Bluetooth HID report details and device lifetime. This is also why adding a peripheral affects the report parser more than the example's display code.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Pair a Wii Remote and open the unified example.</li>
+        <li>Compare the reported buttons and sensor values with physical input.</li>
+        <li>Attach a supported extension and check that its controls appear separately.</li>
+    </ol>
+</div>

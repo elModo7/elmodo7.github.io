@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>One-Click VPN in AutoHotkey</h1>
+    <p><em>A series of AutoHotkey launchers that wrap a repeatable VPN and SSH workflow.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / VPN / SSH / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Desktop orchestration</h3>
+    <p>The 2024 script wraps its main operation in <code>toggleVPN</code>. It controls the configured connection from an AutoHotkey desktop entry point and uses an execution helper for local commands. The session itself is handled by the external connection tools, including a Plink-based SSH component.</p>
+    <h3>Connection check</h3>
+    <p>The script has separate public-IP and connectivity query functions built on WinHTTP. These queries give the UI an observable result from the network state. Starting an external program and successfully observing a connection are distinct steps.</p>
+    <h3>Profile-specific behavior</h3>
+    <p>The archive retains several launcher revisions, including the 2024 desktop variant. The connection settings and workstation assumptions are part of the original setup. The reusable part of the architecture is the separation between the desktop toggle, the external connection program, and the status check.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Use a test profile on a workstation you administer.</li>
+        <li>Start the launcher and confirm it reaches the expected connected state.</li>
+        <li>Check that a disconnected or unavailable profile can be identified before repeating the attempt.</li>
+    </ol>
+</div>

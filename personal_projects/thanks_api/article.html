@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Thanks API</h1>
+    <p><em>A small HTTP endpoint for experimenting with requests and responses from AutoHotkey.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-code" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / HTTP / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Embedded HTTP stack</h3>
+    <p>The main AutoHotkey file includes request parsing, response generation and socket routines. The socket layer uses <code>AHKsock</code> for listening and asynchronous events. The HTTP layer interprets request paths and queries and builds the response before the socket layer sends it.</p>
+    <h3>Application handlers</h3>
+    <p>The <code>HttpHandler</code> and local route functions sit above those primitives. The code has paths for serving files, selecting MIME types, and producing a not-found response. A handler can read data from disk and choose what to return without repeating lower-level connection work.</p>
+    <h3>Reusable boundary</h3>
+    <p>The implementation bundles the generic server and the project-specific routes into one script. A request still travels through three distinct steps, from bytes and connection state, to an HTTP request, to a route response. This is what makes the file a useful small API prototype.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Run the HTTP endpoint locally.</li>
+        <li>Send a sample request and inspect the response.</li>
+        <li>Change a test input and compare the returned result.</li>
+    </ol>
+</div>

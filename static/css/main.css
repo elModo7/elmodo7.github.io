@@ -47,6 +47,65 @@ a:hover {
 	position: relative;
 	background: transparent;
 }
+
+.article-gallery-frame,
+.article-gallery-cover figure {
+	border-radius: 12px;
+}
+
+article-cover-gallery {
+	display: block;
+}
+
+.article-gallery-slides {
+	position: relative;
+	aspect-ratio: 16 / 9;
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+.article-gallery-slides img.article-image {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	opacity: 0;
+}
+
+.article-gallery-slides img[data-active] {
+	opacity: 1;
+}
+
+.article-gallery-cover {
+	width: 100%;
+	max-width: 760px;
+	margin: 0 auto;
+}
+
+.article-gallery-controls {
+	display: flex;
+	justify-content: center;
+	gap: 0.5rem;
+	margin-top: 0.75rem;
+}
+
+.article-gallery-controls [aria-pressed="true"] {
+	color: #fff;
+	background: #475569;
+	border-color: #64748b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.article-gallery-controls [data-pause] {
+		display: none;
+	}
+}
+
+.article-gallery-cover figure::before {
+	pointer-events: none;
+}
+
 .article-image figure::before {
 	position: absolute;
 	top: 0;

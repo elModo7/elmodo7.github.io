@@ -1,0 +1,48 @@
+<div class="cl-preview-section mb-4">
+    <h1>Resident Evil Tuya Light Health Meter</h1>
+    <p><em>A Resident Evil 1 ambient health indicator that maps the game’s health state to a Tuya light.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Resident Evil 1 / Tuya Cloud / Wi-Fi</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>I combined two ideas from earlier projects to make the room lighting reflect the player's health in Resident Evil 1. The source for the combined prototype is no longer available. The two component projects show how the game state and the light control worked.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Game data source</h3>
+    <p>The Resident Evil tracker and health panel illustrate the native side. AutoHotkey identifies the running Classic Rebirth game and keeps the Win32 state-reading logic near the game's interpretation code. The resulting health state can feed a GUI indicator or, in this prototype, an ambient output.</p>
+    <h3>Device control adapter</h3>
+    <p>The retained Tuya4AHK library handles device identity, authenticated WinHTTP calls, and JSON. A health indicator can pass a state change to that adapter without handling signing or access tokens. The bulb's available control operations depend on its Tuya device capabilities.</p>
+    <h3>Reconstructing the boundary</h3>
+    <p>The two retained components establish the inputs and outputs of the integration. The precise mapping from health to light settings and the cadence at which the prototype sent updates are undocumented.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open the inventory tracker alongside a supported Resident Evil 1 session and observe the health indicator.</li>
+        <li>Use the Tuya4AHK example to confirm that the light accepts a reversible state change.</li>
+        <li>Compare a change in game health with the kind of light transition the prototype was designed to show.</li>
+    </ol>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Source Code</h2>
+    <ul>
+        <li><a href="https://github.com/elModo7/InventoryViewer_RE1PC" target="_blank" rel="noopener noreferrer">InventoryViewer_RE1PC</a></li>
+        <li><a href="https://github.com/elModo7/Tuya4AHK" target="_blank" rel="noopener noreferrer">Tuya4AHK</a></li>
+    </ul>
+</div>

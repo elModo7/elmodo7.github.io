@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Visual Novel in AutoHotkey</h1>
+    <p><em>A scene-based desktop story with custom dialogue and interactive rooms.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-book-open" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows GUI / Interactive Fiction</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Shared dialogue runtime</h3>
+    <p><code>functions.ahk</code> provides the reusable dialogue box, text iteration and routines for showing or hiding the presentation. It also checks DPI scaling. Individual scenes can keep their own story text while reusing the way the application places and advances a line.</p>
+    <h3>Scene-local interaction</h3>
+    <p>The arrival scene defines its own callbacks for the door, bell, and elevator buttons. Shared click helpers register and clear interaction events as the player changes views. A scene owns the interactive areas that make sense for its current background.</p>
+    <h3>Progress and audio</h3>
+    <p>The callbacks move the story from one local state to another, such as selecting a floor or waiting at an entrance. An audio timer in the arrival scene changes the soundtrack independently of dialogue advancement. This keeps scene transitions, dialogue rendering and ambient audio in distinct parts of the runtime.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the story in its desktop window.</li>
+        <li>Move from the opening scene into an interactive room.</li>
+        <li>Check how a scene reuses the same dialogue presentation while showing different text.</li>
+    </ol>
+</div>

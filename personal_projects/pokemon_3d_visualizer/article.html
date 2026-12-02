@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon Gen II and III 3D Visualizer</h1>
+    <p><em>An emulator-driven overlay that displays animated Pokémon sprites based on battle state.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-images" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Emulators / Animated GIF</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Selecting an animation</h3>
+    <p>The main AutoHotkey loop uses <code>gba_mem</code> and <code>pokecrystal</code> for local game state. It tracks whether a battle was already active and selects a sprite for the current battle context. That state tracking allows the overlay to replace or stop an animation when the encounter changes.</p>
+    <h3>GIF decoding</h3>
+    <p><code>PlayGif</code> and the animation classes handle loading a bitmap, choosing frames and reading each frame's delay. The renderer can maintain playback independently from the emulator check. It includes a cleanup path for bitmaps and image resources when an animation is replaced.</p>
+    <h3>How the visual assets fit</h3>
+    <p>Normal and shiny animations live in separate asset groups. The runtime displays pre-rendered GIFs, so choosing the appearance and playing it are the overlay's responsibilities. The apparent 3D effect comes from the source animations.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the overlay alongside a supported emulator.</li>
+        <li>Enter a battle and compare its species with the displayed animation.</li>
+        <li>End the battle and check that the overlay reacts to the state change.</li>
+    </ol>
+</div>

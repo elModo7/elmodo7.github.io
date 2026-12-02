@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Piou Piou Multiplayer Card Game</h1>
+    <p><em>A client-server card game prototype built with AutoHotkey GUIs and sockets.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / TCP / JSON / Windows GUI</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Server-owned state</h3>
+    <p><code>Server.ahk</code> manages player count, the deck, dealing, the current turn and win conditions. Functions for egg and chicken actions live on the server side. Processing those operations in one place gives the clients a common authoritative state for a match.</p>
+    <h3>TCP message flow</h3>
+    <p>Both sides include <code>Socket</code> and <code>JSON</code>. The server accepts clients and processes received actions. It prepares the data returned for each turn and sends it through the connection. The player runs a receive callback and uses its decoded result to change the GUI.</p>
+    <h3>Interaction and display</h3>
+    <p><code>Player.ahk</code> has routines for drawing the hand, selecting cards or opponents, and opening defense and results windows. Those functions control local interaction. The server still determines which turn is active and when the game has ended.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the server and connect two local players.</li>
+        <li>Follow a turn change on each client.</li>
+        <li>Check that both views reflect the same sequence of turns.</li>
+    </ol>
+</div>

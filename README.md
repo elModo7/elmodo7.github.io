@@ -14,6 +14,30 @@ Basically a *very minified* version of my:
 > <br>All in all it shows how I have been **improving over the years** and this site is a way for having a **_backlog_** or "time machine" for old projects while also serving as **my portfolio**.
 
 
+## Article covers
+
+Keep using `img` for a single cover. To rotate several covers, add `imageGallery`
+to the article's record in `static/data/`. List the images in display order.
+
+```json
+{
+    "imageGallery": {
+        "images": [
+            "static/img/personal_projects/ahk_voice_commands_1.jpg",
+            "static/img/personal_projects/ahk_voice_commands_2.jpg"
+        ],
+        "intervalMs": 4000,
+        "fadeMs": 650
+    }
+}
+```
+
+`intervalMs` is how long each image stays fully visible. `fadeMs` controls the
+transition. Set it to `0` for an instant change. The defaults are 4000 and 650
+milliseconds. Article pages show their cover and offer image selection and
+playback controls when there are several images. With reduced motion enabled,
+images change only when selected.
+
 ## Web Preview:
 ### About
 ![image](https://github.com/user-attachments/assets/7d47c989-8694-400d-a770-63bf7ccdf07e)

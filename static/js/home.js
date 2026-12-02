@@ -66,7 +66,8 @@ $(document).ready(function () {
 			loadBreadcrumbEvents();
 			if(articlePath != "undefined" && articlePath != ""){
 				$("#article_breadcrumb").html(articleTitle);
-				$("#article_body").load(articlePath, function(){
+				$("#article_body").load(articlePath, function(responseText, textStatus){
+					if (textStatus !== "error") showArticleGallery(articlePath);
 					loadJS("static/js/prism.js", true);
 					animateToTop();
 				});

@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Twitch Chat Bot</h1>
+    <p><em>A modular Twitch IRC bot with console and desktop variants.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-comments" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Twitch IRC / JSON / OBS</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Socket and API layers</h3>
+    <p>The console bot loads <code>WS2</code>, <code>LibCon</code>, <code>JSON</code>, and <code>TwitchAPI</code>. <code>WS2</code> handles the persistent IRC connection. The Helix wrapper and WinHTTP call sites cover HTTP-based operations. They have a different request and response cycle from the IRC stream.</p>
+    <h3>Message dispatch</h3>
+    <p>The IRC reader receives chat lines and the included <code>Commands.ahk</code> interprets them. <code>cargarComandosCustom</code> loads custom command data. The command layer also contains elapsed-time and coin helpers, so changes to chat features can stay outside the socket event handler.</p>
+    <h3>Local production actions</h3>
+    <p>Some commands invoke local OBS scene actions, while others reply in Twitch chat or consume HTTP data. The bot also has timers for reminders and console cleanup. Keeping those timers and integrations separate avoids conflating normal chat traffic with periodic work.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Connect to a channel you control.</li>
+        <li>Try a built-in chat command and read the console output.</li>
+        <li>Check any OBS action against a test scene before using it on a live stream.</li>
+    </ol>
+</div>

@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>OBS Remote Sound Panel</h1>
+    <p><em>An AutoHotkey panel for inspecting and controlling audio inputs through OBS WebSocket.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-sliders-h" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / OBS Studio / OBS WebSocket</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>OBS connection and state</h3>
+    <p>The panel includes an AutoHotkey WebSocket library and <code>cJSON</code>. Connection and message handlers own the OBS connection lifecycle. The panel can ask OBS for inputs and obtain the current mute and volume values before displaying controls for those sources.</p>
+    <h3>Control requests</h3>
+    <p>The UI invokes native handlers such as <code>setMute</code> and <code>setVolume</code>. They call the corresponding OBS WebSocket operations. OBS applies the mixer change and reports its own state. The panel is a control surface for the OBS mixer.</p>
+    <h3>Embedded page</h3>
+    <p><code>Neutron</code> hosts the web-based view inside the AutoHotkey process. The view and the OBS socket do different jobs. A browser event changes what the panel asks OBS to do, while the connection and response handling remain in AutoHotkey.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Connect to a test OBS scene collection.</li>
+        <li>Compare the listed inputs and volumes with the OBS mixer.</li>
+        <li>Change a test input's mute state and verify it in OBS.</li>
+    </ol>
+</div>

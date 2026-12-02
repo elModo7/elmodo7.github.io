@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon Crystal Shiny Hunting Bot</h1>
+    <p><em>An emulator-based encounter monitor with single-instance and multi-instance versions.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-star" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Game Boy Color / Emulators</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>State-driven detection</h3>
+    <p>Both scripts include <code>gba_mem</code> and a compact Pokémon Crystal decoder. The periodic loop reads the emulated state and can distinguish an encounter and whether the in-game data marks it shiny. The display or notification layer receives that result as a game observation.</p>
+    <h3>Following multiple processes</h3>
+    <p>The multi-instance script adds helpers for separate emulator sessions and a <code>button_mapper</code> include. Inputs and observations have to stay associated with the intended instance as the loop walks the available sessions. It also has a separate game-data logging helper.</p>
+    <h3>Output paths</h3>
+    <p>The single-instance archive includes a WhatsApp helper, while the multi-instance version includes a notification module. JSON and data-copy helpers sit alongside the state path. Keeping notification delivery separate from recognition lets a local result remain useful even if an external message fails.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the bot against a supported emulator setup.</li>
+        <li>Check detection on a known encounter in one emulator window.</li>
+        <li>In the multi-instance variant, verify which instance each reported result belongs to.</li>
+    </ol>
+</div>

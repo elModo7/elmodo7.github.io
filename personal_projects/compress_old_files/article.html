@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Compress Files Older Than X Months</h1>
+    <p><em>An AutoHotkey batch tool that archives files based on their last modification date.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-file-archive" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / 7-Zip / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Selecting candidates</h3>
+    <p>The batch script enumerates files, reads <code>A_LoopFileTimeModified</code>, and compares dates with its <code>monthDiff</code> helper. It uses the calculated age to choose the files that enter the archive workflow. Newer files simply do not enter that branch of the loop.</p>
+    <h3>Organizing the batch</h3>
+    <p>The code creates destination directories and moves selected files as part of staging. <code>makeBackup7z</code> launches the external 7-Zip utility through <code>RunWait</code>. Using a separate executable keeps archive encoding outside AutoHotkey and gives the script a defined point at which the compression process has returned.</p>
+    <h3>Filesystem changes and reporting</h3>
+    <p>The workflow contains both file moves and directory cleanup, and records activity with <code>FileAppend</code>. Those are distinct filesystem effects. A review of a test run should therefore compare the source directory, destination archive, and log to see the complete outcome.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Prepare a test folder with files on either side of the age threshold.</li>
+        <li>Run the utility against the test data.</li>
+        <li>Inspect the archive and the log, then confirm that recent files were left in place.</li>
+    </ol>
+</div>

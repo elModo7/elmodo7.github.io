@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Twitch Plays Bot in AutoHotkey</h1>
+    <p><em>A chat-driven controller that translates Twitch messages into local game inputs.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Twitch IRC / Input Automation</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>IRC adapter</h3>
+    <p><code>Bot.ahk</code> uses <code>WS2.ahk</code> to connect to Twitch IRC. <code>HandleData</code> and <code>ReadIRC</code> receive socket events and process chat lines, then pass message text to the local <code>Commands.ahk</code> script. This boundary lets the input layer work on chat text without holding a socket.</p>
+    <h3>Parsing and dispatching input</h3>
+    <p><code>InterpretarPulsaciones</code> splits the input into tokens. The command script has separate handlers for single presses, counted presses and additive inputs. Their different names reflect different scheduling needs, since one button press and a sequence can occupy the same input target for different lengths of time.</p>
+    <h3>Keeping chat features separate</h3>
+    <p>The command file also has coin and elapsed-time helpers. A chat message can affect bot state or trigger a local control operation, depending on how it is parsed. The game sees ordinary input events and has no dependency on the Twitch connection.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Connect to a test channel and open the intended local game.</li>
+        <li>Send a recognized control message and check the corresponding action.</li>
+        <li>Try ordinary chat text and verify that it does not trigger a control.</li>
+    </ol>
+</div>

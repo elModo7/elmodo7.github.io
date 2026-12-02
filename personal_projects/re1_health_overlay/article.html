@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Resident Evil 1 Health Overlay</h1>
+    <p><em>A Windows overlay that keeps Resident Evil 1 health visible during play.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-heartbeat" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows / Game Overlay</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>State adapter</h3>
+    <p>The health-panel script finds the local game process and uses its own Win32 state-reading helper. That code is where edition-specific behavior lives. The overlay receives the resulting game state through the AutoHotkey script and can update its controls without repeating the process lookup.</p>
+    <h3>Window and overlay lifecycle</h3>
+    <p>The script has separate show and hide handlers, along with a timer that removes the overlay when required. Keeping window lifetime separate from health acquisition makes it possible to stop showing the panel during a transition while still keeping the game-facing state logic in one place.</p>
+    <h3>Relationship to the minimap</h3>
+    <p>The health panel ships alongside a radar/minimap prototype but can run as its own AutoHotkey window. Godot is used by the minimap renderer in that collection. This panel has its own update behavior and is useful even when there is no minimap client connected.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Run the panel with the supported game build.</li>
+        <li>Observe the overlay before and after a health change.</li>
+        <li>Check that the panel can be hidden when the game view needs to be unobstructed.</li>
+    </ol>
+</div>

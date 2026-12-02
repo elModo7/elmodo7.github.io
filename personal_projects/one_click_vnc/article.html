@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>One-Click VNC</h1>
+    <p><em>An AutoHotkey launcher for a repeatable TightVNC setup on Windows.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-desktop" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / TightVNC / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Installer as an external program</h3>
+    <p>The AutoHotkey installer scripts launch TightVNC setup as a separate program. Their control flow includes pauses and later service-related operations, which groups several Windows setup actions into a repeatable script without implementing any part of the VNC protocol in AutoHotkey.</p>
+    <h3>Setup and runtime ownership</h3>
+    <p>The automation handles the installation and service setup workflow. TightVNC owns the Windows service and the actual desktop-sharing protocol. Once installation is complete, the viewer and server communicate using the ordinary native VNC tools.</p>
+    <h3>Where to diagnose failures</h3>
+    <p>An installer failure and an unreachable VNC service happen at different boundaries. The script can be reviewed for what it launches and when. The installed service and an authorized client connection provide separate checks that the runtime is available.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Try the launcher on a test Windows system you administer.</li>
+        <li>Confirm the expected TightVNC setup is present.</li>
+        <li>Connect using a conventional client in the authorized test network.</li>
+    </ol>
+</div>

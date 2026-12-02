@@ -42,6 +42,147 @@ function unbindEvents(){
 	$(".article-link").unbind(); // Articles
 }
 
+function articleGalleryImages(article) {
+	const images = article.imageGallery?.images;
+	return Array.isArray(images)
+		? [...new Set(images.filter(image => typeof image === "string" && image.trim()))]
+		: [];
+}
+
+function renderArticleImage(article, imageClasses = "img-fluid article-image w-100", showControls = false) {
+	const escapeAttribute = value => String(value ?? "").replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
+	const title = escapeAttribute(article.title.replace(/<[^>]*>/g, ""));
+	const images = articleGalleryImages(article);
+	if (images.length < 2) {
+		return '<figure><img src="' + escapeAttribute(images[0] ?? article.img) + '" alt="' + title + '" class="' + imageClasses + '"></figure>';
+	}
+
+	const { intervalMs, fadeMs } = article.imageGallery;
+	const interval = Number.isFinite(intervalMs) && intervalMs > 0 && intervalMs <= 2147483647 ? intervalMs : 4000;
+	const fade = Number.isFinite(fadeMs) && fadeMs >= 0 ? fadeMs : 650;
+	const slides = images.map((image, index) => {
+		const attributes = index === 0 ? 'alt="' + title + '" data-active' : 'alt="" aria-hidden="true"';
+		return '<img src="' + escapeAttribute(image) + '" ' + attributes + ' class="img-fluid article-image w-100">';
+	});
+	const controls = showControls ? '<div class="article-gallery-controls" role="group" aria-label="Cover images">' +
+		images.map((image, index) => {
+			const number = index + 1;
+			return '<button type="button" class="btn btn-sm btn-outline-secondary" data-slide="' + index +
+				'" aria-label="Show image ' + number + '" aria-pressed="' + (index === 0) + '">' + number + '</button>';
+		}).join("") + '<button type="button" class="btn btn-sm btn-outline-secondary" data-pause>Pause</button></div>' : "";
+
+	return '<figure class="article-gallery-frame"><article-cover-gallery data-interval-ms="' + interval +
+		'" data-fade-ms="' + fade + '"><div class="article-gallery-slides">' + slides.join("") + '</div>' +
+		controls + '</article-cover-gallery></figure>';
+}
+
+class ArticleCoverGallery extends HTMLElement {
+	connectedCallback() {
+		this.addEventListener("click", this.handleControl);
+		this.schedule();
+	}
+
+	disconnectedCallback() {
+		this.removeEventListener("click", this.handleControl);
+		clearTimeout(this.timer);
+		this.animation?.cancel();
+		this.animation = null;
+	}
+
+	handleControl = event => {
+		const button = event.target.closest("button");
+		if (!button) return;
+		if (button.hasAttribute("data-pause")) {
+			this.paused = !this.paused;
+			button.textContent = this.paused ? "Play" : "Pause";
+			this.schedule();
+		} else if (button.hasAttribute("data-slide")) {
+			const image = this.querySelectorAll(".article-gallery-slides img")[Number(button.dataset.slide)];
+			if (image?.complete && image.naturalWidth > 0) this.show(image);
+		}
+	};
+
+	schedule() {
+		clearTimeout(this.timer);
+		if (this.isConnected && !this.paused) {
+			this.timer = setTimeout(() => this.advance(), Number(this.dataset.intervalMs));
+		}
+	}
+
+	advance() {
+		const focusedCard = this.closest("a.article-link:focus-visible");
+		const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+		if (this.animation || document.hidden || reducedMotion || focusedCard) {
+			this.schedule();
+			return;
+		}
+
+		const current = this.querySelector("[data-active]");
+		const images = [...this.querySelectorAll(".article-gallery-slides img")];
+		const index = images.indexOf(current);
+		const next = images.slice(index + 1).concat(images.slice(0, index))
+			.find(image => image.complete && image.naturalWidth > 0);
+		if (next) this.show(next);
+		else this.schedule();
+	}
+
+	async show(next) {
+		clearTimeout(this.timer);
+		this.animation?.cancel();
+		this.animation = null;
+		const current = this.querySelector("[data-active]");
+		if (next === current) {
+			this.schedule();
+			return;
+		}
+
+		const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+		const fade = reducedMotion ? 0 : Number(this.dataset.fadeMs);
+		if (fade > 0) {
+			const animation = next.animate({ opacity: [0, 1], zIndex: [1, 1] }, { duration: fade, easing: "ease-in-out", fill: "forwards" });
+			this.animation = animation;
+			try {
+				await animation.finished;
+			} catch {
+				return;
+			}
+			if (this.animation !== animation) return;
+		}
+		current.removeAttribute("data-active");
+		next.setAttribute("data-active", "");
+		this.animation?.cancel();
+		this.animation = null;
+		const activeIndex = Array.from(next.parentElement.children).indexOf(next);
+		this.querySelectorAll("[data-slide]").forEach((button, index) => {
+			button.setAttribute("aria-pressed", index === activeIndex);
+		});
+		this.schedule();
+	}
+}
+
+customElements.define("article-cover-gallery", ArticleCoverGallery);
+
+function showArticleGallery(articlePath) {
+	const container = document.getElementById("article_gallery");
+	const path = articlePath.replace(/^(?:\.\/|\/)+/, "");
+	const section = path.split("/")[0];
+	const catalogs = { personal_projects: personalProjects, work_projects: workProjects, pills };
+	if (!container || !Object.hasOwn(catalogs, section)) return;
+
+	const render = articles => {
+		const article = articles.find(item => item.page === path);
+		if (container.isConnected && article && (article.img || articleGalleryImages(article).length)) {
+			container.innerHTML = renderArticleImage(article, undefined, true);
+			container.hidden = false;
+		}
+	};
+	if (catalogs[section]) {
+		render(catalogs[section]);
+	} else {
+		fetch("static/data/" + section + ".json").then(response => response.json()).then(render).catch(() => {});
+	}
+}
+
 function bindArticles(){
 	$(".article-link").click(function(){
 		if($(this).attr('href') === undefined) { 
@@ -83,6 +224,8 @@ function bindArticles(){
 								$("#article_title_description").append('<br>I am also available for <span class="text-warning">real time feedback about it on </span><a class="text-primary" href="https://discord.gg/stu2vkJ" target="_blank">Discord <i class="fab fa-discord"></i></a>.');
 								$("#article_title_description").append('<br>And you can also find me on <a class="text-info" href="https://t.me/victor_smp" target="_blank">Telegram <i class="fab fa-telegram-plane"></i></a>.');
 							});
+						}else{
+							showArticleGallery(articlePath);
 						}
 						animateToTop();
 					});

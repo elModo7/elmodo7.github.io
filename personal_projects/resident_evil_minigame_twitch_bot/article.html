@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Resident Evil Minigame Twitch Bot</h1>
+    <p><em>A chat bot that runs a small Resident Evil-themed game through Twitch messages.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-skull" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Twitch IRC / Chat Games</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>IRC shell and minigame module</h3>
+    <p><code>Bot.ahk</code> owns the Twitch connection through <code>WS2</code> and includes <code>residentEvil.ahk</code>. After the IRC reader finds a chat message, the minigame module handles it. The game runs in the bot process and expresses its world through messages, alerts and sound.</p>
+    <h3>Equipment and encounter data</h3>
+    <p>The minigame includes separate definitions for weapons, enemies and bosses. Command functions handle actions such as equipping, reloading, using or dropping an item. This keeps the definitions of items and opponents separate from the event code that changes the active player state.</p>
+    <h3>Timed progression</h3>
+    <p>There are independent timers for item, enemy and boss events, as well as health-related updates and alert cleanup. An encounter can be introduced on one schedule while a short-lived alert is cleared on another. Reading and rendering chat remains the responsibility of the IRC shell.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Run the bot in a test channel.</li>
+        <li>Send a supported minigame message and follow the bot response.</li>
+        <li>Compare game responses with ordinary chat that does not invoke the minigame.</li>
+    </ol>
+</div>

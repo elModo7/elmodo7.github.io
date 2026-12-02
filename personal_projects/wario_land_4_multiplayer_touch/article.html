@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Wario Land 4 Multiplayer and Touch Screen</h1>
+    <p><em>A two-player Wario Land 4 map experiment that combines TCP and touch input.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / TCP / Game Boy Advance / Touch Input</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Local view and peer state</h3>
+    <p>The compact map uses <code>gba_mem</code> for the local emulator and <code>WarioLand4Pos</code> for the position model. The socket portion has separate callbacks for accepting, receiving, and handling peer data. <code>drawPlayer2</code> uses the remote player's data without replacing the state used for the local marker.</p>
+    <h3>Map geometry</h3>
+    <p>Image sizing and offset helpers map positions to the compact view. The script also has geometric helpers for intersecting the displayed boundaries. A coordinate belongs to one game session, while the map transform belongs to the view, which is why the script draws the two players separately.</p>
+    <h3>Touch input</h3>
+    <p>Touch is a separate Windows message path in the map window. The pointer or touch event operates on the local interface, while the emulator loop and TCP callbacks continue supplying independent updates. The touchscreen and multiplayer portions share the same rendering surface.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Use the project's local emulator setup for two players.</li>
+        <li>Open the compact map and check that player markers update independently.</li>
+        <li>Test a supported touch action and verify the corresponding interface response.</li>
+    </ol>
+</div>

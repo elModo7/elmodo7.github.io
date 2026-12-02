@@ -1,0 +1,40 @@
+<div class="cl-preview-section mb-4">
+    <h1>TCP License Server with HWID Validation</h1>
+    <p><em>An AutoHotkey licensing service that validates serials over TCP against a hardware fingerprint.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-key" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / TCP / Windows / Licensing</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>I built this service to share one licensing backend across several Windows scripts. Earlier versions of Nova Macros, now LibreDeck, were among the projects that used it.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Processes and message handling</h3>
+    <p>The project has separate AutoHotkey server and client entry points. Both contain a <code>SocketTCP</code> wrapper with asynchronous callbacks. The server accepts clients and handles their requests, while the client receives replies and uses a separate validation timer. This keeps connection handling apart from a consuming application's UI.</p>
+    <h3>License lifecycle</h3>
+    <p>The service recognizes a serial and its machine binding and records validation activity. A separate license-list utility and support for generating or unbinding serials give the administrator operations beyond a normal client validation. A change to a binding is an explicit management action.</p>
+    <h3>Integration with desktop scripts</h3>
+    <p>The client owns request and response processing and the consuming script acts on the result. Earlier versions of Nova Macros used that division. The archive contains message serialization and cryptography helpers on each side, while the central service owns the license record and validation decision.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Issue a serial for a test installation.</li>
+        <li>Confirm validation from the machine associated with that serial.</li>
+        <li>Clear the test binding through the management flow and verify that the license can be reassigned.</li>
+    </ol>
+</div>

@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>EmuHook AutoHotkey</h1>
+    <p><em>An AutoHotkey library that gives game tools a common interface to emulator memory.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-microchip" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Emulators / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Process discovery and handle ownership</h3>
+    <p><code>EmuHook.ahk</code> exposes a class that identifies a supported emulator, resolves its running process, and manages the resulting process handle. Construction and cleanup functions define that handle's lifetime. Game tools can retain an instance without each needing its own process discovery code.</p>
+    <h3>Memory-region abstraction</h3>
+    <p>The library has separate accessors for emulator memory, working RAM, and save RAM. Those accessors turn an emulator-specific layout into a region a caller can reason about. The underlying read helpers support typed and indirect reads through Win32 process APIs.</p>
+    <h3>Separating console and game knowledge</h3>
+    <p>Emulator selection belongs to EmuHook. Interpreting a region as a Pokémon party, a timer, or a stage belongs to the calling tool. That division allows examples for different consoles to share the same process layer while supplying their own data interpretation.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Run an emulator covered by the examples.</li>
+        <li>Start the example for the emulated system and check that it identifies the intended process.</li>
+        <li>Try a read-only state query and compare it with the game.</li>
+    </ol>
+</div>

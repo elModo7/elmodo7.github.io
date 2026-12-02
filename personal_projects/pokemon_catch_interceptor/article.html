@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Pokémon Catch Interceptor in Godot</h1>
+    <p><em>An AutoHotkey-to-Godot alert that turns an incoming Pokémon capture event into an animated scene.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-bell" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Godot / GDScript / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Event sender</h3>
+    <p>The sample AutoHotkey script uses <code>cJSON</code> to serialize an alert object and <code>SocketTCP</code> to send it. It supplies the event type together with presentation options. This is a sample event producer. A live game or tracker could supply equivalent data without changing how Godot handles the scene.</p>
+    <h3>Dispatch and queueing</h3>
+    <p>The Godot alert manager registers a presenter and processes a queue of events. It uses <code>newPokemonCapture</code> to route the event to the capture alert. Queueing and presentation are separate responsibilities, so a new event can be received while the current scene is still playing.</p>
+    <h3>Scene lifetime</h3>
+    <p><code>new_pokemon_capture.gd</code> reads image and presentation fields, loads a texture, and coordinates tweens, particles, and audio. It signals completion to the caller. That completion boundary lets the notification service advance the queue without needing to know how long each animation takes.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the Godot notification service with the capture scene available.</li>
+        <li>Send a sample capture event from the AutoHotkey script.</li>
+        <li>Confirm that the image, animation, and audio play through to the end of the alert.</li>
+    </ol>
+</div>

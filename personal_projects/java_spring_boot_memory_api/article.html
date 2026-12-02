@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Java Spring Boot Memory API</h1>
+    <p><em>A Spring Boot prototype that exposes typed results from local Windows process memory.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-microchip" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">Java / Spring Boot / JNA / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Service and request model</h3>
+    <p>This Maven project uses Spring Boot Web to expose a <code>MemoryController</code>. Address and pointer query DTOs represent input in Java, and <code>ResponseDTO</code> represents the service result. The project also declares Springdoc OpenAPI for describing the API and Lombok for model boilerplate.</p>
+    <h3>Native Windows boundary</h3>
+    <p><code>Utils</code> wraps Windows process operations using <code>jna-platform</code> and Kernel32. The native portion owns process access and typed conversions. The controller sits above that boundary and can return structured data without embedding Windows handles in its API representation.</p>
+    <h3>Generic and game-specific data</h3>
+    <p>The source includes a Wario RAM DTO alongside generic address query models. It shows how process-access plumbing can serve a specialized game view, with the game-oriented interpretation expressed as a separate model. This was an experiment with a local Windows process and a service interface.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Use a local test process with known data.</li>
+        <li>Compare a typed response with the values in that test process.</li>
+        <li>Check that an invalid test input produces a distinguishable failure.</li>
+    </ol>
+</div>

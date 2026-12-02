@@ -1,0 +1,35 @@
+<div class="cl-preview-section mb-4">
+    <h1>Wario Land 4 Speedrun Tool</h1>
+    <p><em>A live Wario Land 4 tracker with emulator reads, stage maps and debugging views.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-stopwatch" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Game Boy Advance / GDI+</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Architecture</h2>
+    <h3>Emulator and model layers</h3>
+    <p>The main tracker includes <code>gba_mem</code> and <code>WarioLand4</code>. The former supplies emulator access. The latter exposes <code>getGameData</code> so the tracker can work with a game-oriented state model rather than embedding all of its decoding in the GUI.</p>
+    <h3>Sampling and presentation</h3>
+    <p>The main script runs <code>checkRam</code> periodically. <code>CustomFont</code> supplies fonts and the source also includes <code>vSync</code>. The tracker and debug entry points can present different views while relying on the same game and emulator data.</p>
+    <h3>Map geometry</h3>
+    <p>The full-map script includes <code>WarioLand4Pos</code> and a separate PNG positioning function. Its job is to take position and stage data and place a marker against the corresponding map image. The compact map is another presentation of the same kind of state.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start the supported emulator and open the tracker.</li>
+        <li>Enter a stage that has map data and compare the display with the game.</li>
+        <li>Check room transitions in the tracker or the debug view.</li>
+    </ol>
+</div>

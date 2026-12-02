@@ -20,7 +20,7 @@ function personalProjectsEvents(){
 		}
 		personalProjectsHTML += '</div>';
 		personalProjectsHTML += '<a ' + (value.url == '' ? '' : ('href="' + value.url + '" target="_blank"')) + ' class="link article-link flex-grow-1 d-flex flex-column" article="' + value.page + '" title="' + value.title + '" description="' + value.description + '">';
-		personalProjectsHTML +=	'<div class="article-image column mb-3 mt-2"><div><figure><img src="' + value.img + '" alt="' + value.title + '" class="img-fluid article-image w-100"></figure></div></div>';
+		personalProjectsHTML +=	'<div class="article-image column mb-3 mt-2"><div>' + renderArticleImage(value) + '</div></div>';
 		if(value.ribbon && value.ribbon.color && value.ribbon.name){
 			personalProjectsHTML +=	'<div class="ribbon-wrapper ribbon-lg">';
 			personalProjectsHTML +=	'<div class="ribbon ' + value.ribbon.color + ' text-lg">' + value.ribbon.name + '</div></div>';
