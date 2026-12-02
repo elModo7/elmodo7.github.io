@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>Minecraft Server Creator</h1>
+    <p><em>A historical Windows wizard that prepares and launches a local Spigot server from a version and RAM selection.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-server" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Java / Spigot / Batch</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>The 2020 Minecraft Server Creator puts the steps for starting a local Spigot server in a themed Windows form. I could choose a server version, select the amount of RAM, and pick a destination folder before generating the files.</p>
+    <p>An AutoHotkey v1 GUI handles the form, folder picker, and download progress. Java runs the Spigot JAR, and a generated Windows batch file captures the launch command. The interface uses picture controls, custom button states, and sound feedback.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>From selections to a launcher</h2>
+    <p>The version selection maps to a release-specific JAR download. RAM presets produce a value in megabytes, which becomes both the initial and maximum Java heap in the generated <code>start.bat</code>. The launcher uses <code>nogui</code> for a console-based server process.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Preparing the server folder</h2>
+    <p>Generation stops when no output folder is selected. Otherwise, the prototype rewrites the batch file, prepares <code>eula.txt</code> with acceptance enabled, and downloads the JAR under the predictable name <code>spigot.jar</code>. It opens the output folder and launches the batch file from that directory.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Why keep the launcher on disk?</h2>
+    <p>The batch file makes the GUI's choices visible and lets the server be started again from the output folder. It also exposes a compatibility boundary. The release URLs and JVM flags were chosen for the environments targeted at the time and are separate from the GUI logic.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Choose a release and a RAM preset in the wizard.</li>
+        <li>Confirm the destination folder for the generated batch file and server JAR.</li>
+        <li>Inspect the generated launcher to see how the heap selection and JAR name become a Java command.</li>
+    </ol>
+    <blockquote><p>This is an archive of the 2020 workflow. The original overwrites launcher files and writes EULA acceptance automatically. The article documents that behavior without presenting it as a current setup guide.</p></blockquote>
+</div>

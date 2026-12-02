@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>OBSBOT Tiny 2 Lite OSC Control</h1>
+    <p><em>Control recording, tracking, and gimbal presets through an AutoHotkey wrapper for OSC.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-video" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / OSC / UDP / Win32 DLL</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>The project brings camera actions into an AutoHotkey interface. I can put recording, sleep and wake, and repeatable camera positions behind desktop controls instead of setting each one by hand. This is separate from the voice-control project, which sends key combinations to OBS.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>From a GUI action to an OSC message</h2>
+    <p>The controller library loads the 64-bit <code>OSC2AHK</code> DLL and stores the destination address and port. Its methods turn named actions into an Open Sound Control address and typed integer arguments. The DLL sends those messages over UDP to the configured OSC receiver.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Camera state and framing</h2>
+    <p>Starting and stopping recording use the same command address with different integer values. Other wrapper methods cover snapshots, wake and sleep, zoom, field of view, and tracking modes. A gimbal move puts speed, pan, and pitch into one message. The GUI makes both a preset and a custom coordinate action available.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>What the control panel knows</h2>
+    <p>The send path hands commands to the OSC transport. The wrapper does not implement a response-driven state display, so a click expresses the requested action without proving the camera applied it. I can check the actual framing and recording state in the camera application.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Configure the destination used by the camera application's OSC receiver.</li>
+        <li>Try a gimbal preset and verify the framing from the live preview.</li>
+        <li>Trigger recording or change the tracking mode and verify the resulting camera state.</li>
+    </ol>
+</div>

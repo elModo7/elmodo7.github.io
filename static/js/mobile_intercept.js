@@ -3,7 +3,6 @@ var personalProjects = null;
 var workProjects = null;
 var pills = null;
 var itemsPerPage = 0;
-var personalProjectsTotalPages = 0;
 var workProjectsTotalPages = 0;
 var pillsTotalPages = 0;
 var currentMenuTab = "about_me";
@@ -15,8 +14,6 @@ $(function(){
 	});
 	fetch('static/data/personal_projects.json').then((response) => response.json()).then((json) => {
 		personalProjects = json;
-		itemsPerPage = 9;
-		personalProjectsTotalPages = Math.ceil(personalProjects.length / itemsPerPage) == 0 ? 1 : Math.ceil(personalProjects.length / itemsPerPage);
 	});
 	fetch('static/data/pills.json').then((response) => response.json()).then((json) => {
 		pills = json;

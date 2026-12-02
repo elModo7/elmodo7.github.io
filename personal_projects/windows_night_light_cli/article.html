@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>Windows Night Light CLI</h1>
+    <p><em>An AutoHotkey console tool for Night Light state, color warmth, and monitor brightness.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-adjust" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows / CloudStore / DDC/CI</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>I built this console tool to apply a repeatable display setup from a command line. It exposes separate controls for enabling Night Light, choosing its strength, and setting physical monitor brightness.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Parsing a display preset</h2>
+    <p>The compiled console entry point accepts <code>-nightlight</code>, <code>-nightlight_strength</code>, and <code>-brightness</code> as key-value flags. It prints help for <code>-h</code>, rejects unknown options, and validates the strength and brightness ranges. The original CLI initializes all three values to zero, so a preset should supply each setting it intends to apply.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Changing the Windows color setting</h2>
+    <p>The Night Light helper works with the current user's binary CloudStore records for the state and color settings. It converts between a percentage and a color temperature and uses a separate operation to switch Night Light on or off. The approach relies on the structure of those internal records, so compatibility can vary across Windows builds.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Changing the monitor backlight</h2>
+    <p>Brightness travels through a separate path. The screen helper obtains a physical monitor handle and calls the Windows <code>Dxva2</code> monitor configuration functions to send a VCP brightness value. Support depends on the monitor and connection exposing DDC/CI controls. Changing brightness and changing color warmth affect different parts of the display.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Use the help screen to inspect the three flags.</li>
+        <li>Supply explicit values for the Night Light state, strength, and monitor brightness in one preset.</li>
+        <li>Check the resulting color warmth and backlight separately, since they use different mechanisms.</li>
+    </ol>
+</div>

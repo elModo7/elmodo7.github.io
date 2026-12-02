@@ -710,5 +710,315 @@
         "title": "BatteryLess cart <b>Save Injector & Extractor</b>",
         "url": "https://github.com/elModo7/GBC-Batteryless-Save-Tool-V2",
 		"page": ""
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Unicode"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A JSON-driven internationalization library with runtime locale selection, fallback, and interpolation.",
+        "id": 18,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "json",
+            "unicode"
+        ],
+        "title": "i18n for AutoHotkey",
+        "url": "",
+        "page": "personal_projects/ahk_i18n/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows GUI"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Japanese"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A desktop kana trainer with recognition drills, typed answers, and local high scores.",
+        "id": 19,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows_gui",
+            "japanese"
+        ],
+        "title": "Nihongo Master",
+        "url": "",
+        "page": "personal_projects/nihongo_master/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Win32"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A Windows desktop experiment that places an existing application window behind the desktop icons.",
+        "id": 20,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "win32",
+            "windows"
+        ],
+        "title": "AHK Wallpaper Engine",
+        "url": "",
+        "page": "personal_projects/ahk_wallpaper_engine/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Java"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Spigot"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Batch"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A historical Windows wizard that prepares and launches a local Spigot server from a version and RAM selection.",
+        "id": 21,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "java",
+            "spigot",
+            "batch"
+        ],
+        "title": "Minecraft Server Creator",
+        "url": "",
+        "page": "personal_projects/minecraft_server_creator/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "HTTP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JavaScript"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "A small AutoHotkey HTTP server that reports export progress from the Windows render dialog.",
+        "id": 22,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "http",
+            "json",
+            "javascript"
+        ],
+        "title": "MAGIX Video Export Web Panel",
+        "url": "",
+        "page": "personal_projects/magix_video_export_panel/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Unicode"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Hotstrings"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "Read selected kana in Latin letters and type kana from romaji in Windows applications.",
+        "id": 23,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "unicode",
+            "hotstrings"
+        ],
+        "title": "Japanese Transliterator",
+        "url": "",
+        "page": "personal_projects/japanese_transliterator/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Microsoft Speech"
+            },
+            {
+                "color": "badge-primary",
+                "name": "SAPI"
+            },
+            {
+                "color": "badge-primary",
+                "name": "OBS"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "Recognize a fixed spoken command, trigger a desktop action, and confirm it with speech.",
+        "id": 24,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "microsoft_speech",
+            "sapi",
+            "obs"
+        ],
+        "title": "Voice Commands and TTS in AutoHotkey",
+        "url": "",
+        "page": "personal_projects/ahk_voice_commands/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "WinSock"
+            },
+            {
+                "color": "badge-primary",
+                "name": "TCP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "JSON"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey desktop overlay that queries Minecraft Java server status directly over TCP.",
+        "id": 25,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "winsock",
+            "tcp",
+            "json"
+        ],
+        "title": "Minecraft Server Desktop Widget",
+        "url": "",
+        "page": "personal_projects/minecraft_server_desktop_widget/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "OSC"
+            },
+            {
+                "color": "badge-primary",
+                "name": "UDP"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Win32 DLL"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "Control recording, tracking, and gimbal presets through an AutoHotkey wrapper for OSC.",
+        "id": 26,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "osc",
+            "udp",
+            "win32_dll"
+        ],
+        "title": "OBSBOT Tiny 2 Lite OSC Control",
+        "url": "",
+        "page": "personal_projects/obsbot_osc_control/article.html"
+    },
+    {
+        "badges": [
+            {
+                "color": "badge-dark",
+                "name": "AutoHotkey"
+            },
+            {
+                "color": "badge-primary",
+                "name": "Windows"
+            },
+            {
+                "color": "badge-primary",
+                "name": "CloudStore"
+            },
+            {
+                "color": "badge-primary",
+                "name": "DDC/CI"
+            }
+        ],
+        "date": "2026/12/02",
+        "description": "An AutoHotkey console tool for Night Light state, color warmth, and monitor brightness.",
+        "id": 27,
+        "img": "static/img/personal_projects/ahk.png",
+        "tags": [
+            "ahk",
+            "windows",
+            "cloudstore",
+            "ddc/ci"
+        ],
+        "title": "Windows Night Light CLI",
+        "url": "",
+        "page": "personal_projects/windows_night_light_cli/article.html"
     }
 ]

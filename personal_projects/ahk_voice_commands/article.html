@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>Voice Commands and TTS in AutoHotkey</h1>
+    <p><em>Recognize a fixed spoken command, trigger a desktop action, and confirm it with speech.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-microphone" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Microsoft Speech / SAPI / OBS</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>These experiments let me trigger desktop actions while my hands were busy. One demo speaks a reply to recognized phrases. The OBS variant sends keyboard shortcuts for scene and microphone actions, then speaks an acknowledgement.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Building a command grammar</h2>
+    <p>The scripts use the HotVoice library and a Microsoft Speech Platform recognizer. A grammar combines a command prefix with a fixed set of phrases. Once loaded, HotVoice dispatches a recognition callback with the recognized words. The script joins those words and matches the result against the supported actions.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sending an action to OBS</h2>
+    <p>The OBS example maps three spoken scene choices and two microphone choices to distinct modifier-key combinations. AutoHotkey presses and releases the keys, and OBS handles them through its configured hotkeys. The script uses speech recognition to choose the action and key bindings to integrate with the application.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Speaking the response</h2>
+    <p>The callback creates a <code>SAPI.SpVoice</code> object, selects an installed voice, and adjusts its speaking rate. It can then speak a phrase after a command or reply without taking another action. An acknowledgement confirms that the callback ran. The prototype does not read back the active OBS scene or microphone state.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Select the configured recognizer and load a small command grammar.</li>
+        <li>Speak one configured scene phrase and observe the assigned OBS shortcut.</li>
+        <li>Listen for the acknowledgement and check the actual scene in OBS.</li>
+    </ol>
+</div>

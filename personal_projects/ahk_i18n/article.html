@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>i18n for AutoHotkey</h1>
+    <p><em>A JSON-driven internationalization library with runtime locale selection, fallback, and interpolation.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-language" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / JSON / Unicode</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>A settings label such as Start with Windows should have one stable identifier in the application, even when its wording changes across languages. This AutoHotkey v1 library moves that wording into locale files and gives application code one translation method, <code>t()</code>.</p>
+    <p>The <code>i18n</code> class uses cJSON to read catalogs. Each catalog supplies a <code>language_code</code> and a <code>translations</code> object. The demo configures AutoHotkey to read UTF-8 before loading its catalogs.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Loading and switching catalogs</h2>
+    <p>A caller can load a single file or scan a directory for JSON catalogs. Loading validates the required fields and indexes translations by locale. The example ships with Spanish, English, Chinese, Arabic, and Japanese catalogs, and switches the active locale in one running script.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Resolving a missing translation</h2>
+    <p>The lookup tries the active locale, then the default locale, then each configured fallback in order. With no translation, it returns the supplied default string or the key itself. A dotted key such as <code>menu.file.open</code> can address a nested catalog. An empty value follows the same fallback path as a missing value.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Putting runtime values into translated strings</h2>
+    <p>A map replaces named placeholders such as <code>{author}</code>. An array supplies positional values to AutoHotkey's <code>Format()</code>. The demo uses a named author placeholder and then shows how the same settings key changes across locales.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Load the catalogs with Spanish as the default and English as a fallback.</li>
+        <li>Select Japanese with <code>SetLocale()</code> and look up <code>start_with_windows</code>.</li>
+        <li>Use a named parameter when a translation needs a value supplied by the script.</li>
+    </ol>
+    <blockquote><p>The library returns translated strings. The caller decides when to redraw controls and how to lay out languages that read right to left.</p></blockquote>
+</div>

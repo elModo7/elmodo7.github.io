@@ -1,0 +1,50 @@
+<div class="cl-preview-section mb-4">
+    <h1>Nihongo Master</h1>
+    <p><em>A desktop kana trainer with recognition drills, typed answers, and local high scores.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-book" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Windows GUI / Japanese</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>Nihongo Master turns memorizing Japanese kana into short desktop exercises. Its main menu offers separate Hiragana and Katakana tracks and a Mega Mix section. Each section gives the learner more than one way to practice the same material.</p>
+    <p>AutoHotkey v1 named GUIs implement the screens. Picture controls provide the menu art, text and edit controls show prompts and collect answers, and WAV effects give immediate feedback. Separate script files supply symbol, reading, and vocabulary data.</p>
+</div>
+
+<figure class="mb-4">
+    <img class="shadow-lg article-inner-image" src="static/img/personal_projects/nihongo_master/main_menu.png" alt="Nihongo Master menu artwork with Hiragana, Katakana, and Mega Mix options" width="480" height="640" loading="lazy">
+    <figcaption class="p-2 text-dark">Original main menu artwork.</figcaption>
+</figure>
+
+<div class="cl-preview-section mb-4">
+    <h2>Recognition with four choices</h2>
+    <p>A round draws a random kana and chooses one of four positions for the correct reading. Other positions receive sampled readings. A correct click increments the score and generates another prompt. An incorrect click costs a life. When the run ends, a better score replaces the previous local record for that mode.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Recall and reading practice</h2>
+    <p>The completion exercise presents kana and checks the romanized reading typed into an edit field. Vocabulary drills use a shared index to look up the written word, its reading, and its meaning. After the correct reading is entered, the interface briefly reveals the meaning before advancing.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Screen state</h2>
+    <p>Each menu or drill has its own named window. Navigation creates the next screen and destroys the previous one. The recognition drill uses click handlers, while the typed drills periodically read the edit control to check whether the answer matches.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Choose Hiragana, Katakana, or Mega Mix from the main menu.</li>
+        <li>Start a multiple-choice drill and identify the reading shown by the character.</li>
+        <li>Switch to completion or vocabulary to practice producing a reading without seeing the options.</li>
+    </ol>
+    <blockquote><p>The saved records belong to the multiple-choice modes. They track personal bests on the same machine.</p></blockquote>
+</div>

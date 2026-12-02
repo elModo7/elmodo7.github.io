@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>Japanese Transliterator</h1>
+    <p><em>Read selected kana in Latin letters and type kana from romaji in Windows applications.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-language" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Unicode / Hotstrings</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>This collection explores both directions of kana transliteration. The Jap2Eng helper shows a Latin-letter reading for selected Japanese text. A separate input script expands romanized syllables into kana as I type. Both work alongside ordinary Windows applications.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>From selected kana to a tooltip</h2>
+    <p>The reading helper captures the current selection through the Windows clipboard. It walks the copied text one character at a time and looks each character up in parallel tables of Japanese symbols and romanized syllables. Characters absent from the table pass through unchanged. The result appears in a tooltip beside the current work, and the normal copy shortcut clears it.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>From romaji to kana</h2>
+    <p>The typing script uses AutoHotkey hotstrings for individual syllables and combinations such as <code>kya</code> and <code>sho</code>. These hotstrings expand without waiting for a space or punctuation, which makes the script feel like an input layer. A suspend shortcut switches that behavior off when the same letters are needed for ordinary typing.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Where the mappings stop</h2>
+    <p>The clipboard helper resolves characters independently, so it cannot infer a reading for arbitrary kanji or reliably interpret every multi-character kana combination. The input script can cover a combination explicitly because it sees the whole romanized trigger. That difference makes the two directions useful for different tasks.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Select a short kana sample in a text editor.</li>
+        <li>Use <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>C</kbd> to inspect the romanized tooltip.</li>
+        <li>In a separate test, type a mapped syllable with the hotstring script enabled and compare the resulting kana.</li>
+    </ol>
+</div>

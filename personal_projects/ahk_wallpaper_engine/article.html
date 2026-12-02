@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>AHK Wallpaper Engine</h1>
+    <p><em>A Windows desktop experiment that places an existing application window behind the desktop icons.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-desktop" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / Win32 / Windows</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>What happens if the wallpaper is a live application window? This AutoHotkey v1 experiment takes a window that already draws its own content and places it in the Explorer desktop layer. A video player or browser can then supply the moving content.</p>
+    <p>AutoHotkey handles the hotkeys and window lookup. Win32 calls through <code>DllCall</code> find Explorer windows and change the application's native parent. The source includes two attachment routines and credits the references used to explore the technique.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Finding the target window</h2>
+    <p>The script takes the active process ID and looks up a window associated with that process. The result is a native window handle, which the attachment routines use when moving the window into Explorer's hierarchy. An application with several windows can make that process-level lookup ambiguous.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Finding the layer behind the icons</h2>
+    <p>Both routines ask Explorer's <code>Progman</code> window to create a desktop worker and inspect <code>WorkerW</code> windows. The first looks for a worker without the desktop icon view. The second locates the worker that contains <code>SHELLDLL_DefView</code>, then looks for the following worker and reports an error if it cannot find one.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Reparenting the application</h2>
+    <p>The selected handle becomes a child of the target worker through <code>SetParent</code>. Explorer still draws the icon layer in front, and the original application continues to render the window content. That separation lets the prototype reuse applications with very different rendering pipelines.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Open a desktop application that renders the content you want to display.</li>
+        <li>Focus its window and use F1 to try the first attachment method or F2 for the alternate Explorer lookup.</li>
+        <li>Check whether Explorer placed the window behind the icons on that Windows installation.</li>
+    </ol>
+    <blockquote><p>This prototype depends on Explorer's window hierarchy and does not include a detach command or persistent wallpaper profiles.</p></blockquote>
+</div>

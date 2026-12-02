@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>Minecraft Server Desktop Widget</h1>
+    <p><em>An AutoHotkey desktop overlay that queries Minecraft Java server status directly over TCP.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-server" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / WinSock / TCP / JSON</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>This widget keeps a Minecraft Java server's player count and response time visible on the Windows desktop. The second version queries the server itself, then renders the latest result over a custom background using a borderless AutoHotkey window.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sending a status query</h2>
+    <p>The script resolves the server over IPv4 and opens a TCP socket through <code>ws2_32</code>. It builds the Minecraft handshake and a status request. Packet lengths and IDs use VarInts, and the port is written in network byte order. The receiver reads complete framed packets because a TCP read can return just part of a packet.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Reading the JSON and timing the ping</h2>
+    <p>The status response contains JSON. The script uses it to extract the server version and the online and maximum player counts. A ping and pong exchange timed through <code>QueryPerformanceCounter</code> supplies the round-trip measurement shown by the widget. That number measures the status connection, which can differ from latency during play.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Keeping the result on the desktop</h2>
+    <p>A ten-second timer refreshes the text, and a desktop attachment helper places the widget in Explorer's desktop layer. The protocol query runs separately from the display logic. This lets the widget reuse the same status fields on each refresh even when the previous query failed.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Configure the address of a Minecraft Java server you use.</li>
+        <li>Read its version and player count from the desktop widget.</li>
+        <li>Compare the displayed counts across refreshes as players connect or leave.</li>
+    </ol>
+</div>

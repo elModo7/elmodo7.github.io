@@ -1,0 +1,45 @@
+<div class="cl-preview-section mb-4">
+    <h1>MAGIX Video Export Web Panel</h1>
+    <p><em>A small AutoHotkey HTTP server that reports export progress from the Windows render dialog.</em></p>
+</div>
+
+<div class="row">
+    <div class="col-md-6 col-12">
+        <div class="info-box bg-gradient-info shadow-lg">
+            <span class="info-box-icon"><i class="fas fa-film" aria-hidden="true"></i></span>
+            <div class="info-box-content">
+                <span class="info-box-number">Technology Stack</span>
+                <span class="text-wrap">AutoHotkey / HTTP / JSON / JavaScript</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Project Overview</h2>
+    <p>A long video export can finish while I am away from the editor. This project turns the status already visible in MAGIX Video Deluxe into a lightweight browser dashboard that can be checked from another device on a trusted network.</p>
+    <p>AutoHotkey v1 reads Windows dialog controls with <code>ControlGetText</code>. AHKhttp and AHKsock serve the snapshot as JSON and generate a Bootstrap page. Browser JavaScript refreshes the dashboard with asynchronous XMLHttpRequest calls.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Reading the editor&#x27;s progress</h2>
+    <p>The script reads a set of static controls from the export dialog to obtain the percentage, elapsed and remaining time, frames processed, output sizes, free disk space, and the output name. It groups those values into a snapshot for the browser.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>Three views of the same script</h2>
+    <p>The root route presents the available views. <code>/data</code> serializes the latest readings as JSON, while <code>/gui</code> serves the browser dashboard. Once the dashboard is open, it asks for fresh data once per second and updates the progress bar and labels without reloading the page.</p>
+</div>
+<div class="cl-preview-section mb-4">
+    <h2>The dialog is the integration boundary</h2>
+    <p>The adapter depends on the dialog class and the numbering of its static controls. A different editor build, a dialog that has already closed, or another matching window can change what the reader sees. The HTTP layer is separate from those selectors, so the browser only needs the snapshot fields.</p>
+</div>
+
+<div class="cl-preview-section mb-4">
+    <h2>Sample Workflow</h2>
+    <ol>
+        <li>Start an export in the editor so its progress dialog is available.</li>
+        <li>Open the dashboard and watch the progress bar, remaining time, and frames counter.</li>
+        <li>Use the JSON view to inspect the fields the dashboard consumes.</li>
+    </ol>
+    <blockquote><p>The prototype is a status viewer. It was designed for a trusted network and has no access controls of its own.</p></blockquote>
+</div>
