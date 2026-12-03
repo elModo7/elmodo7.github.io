@@ -1524,7 +1524,7 @@
         "date": "2026/12/02",
         "description": "A live room map for the original Resident Evil 1 PC release.",
         "id": 42,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/re1_real_time_map/cover.jpg",
         "tags": [
             "ahk",
             "windows",
@@ -1556,7 +1556,7 @@
         "date": "2026/12/02",
         "description": "A live inventory viewer with a desktop GUI and a browser-facing tracker variant.",
         "id": 43,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/re1_real_time_inventory/cover.jpg",
         "tags": [
             "ahk",
             "sse",
@@ -1585,7 +1585,7 @@
         "date": "2026/12/02",
         "description": "A Windows overlay that keeps Resident Evil 1 health visible during play.",
         "id": 44,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/re1_health_overlay/cover.jpg",
         "tags": [
             "ahk",
             "windows",
@@ -1613,7 +1613,7 @@
         "date": "2026/12/02",
         "description": "A chat bot that runs a small Resident Evil-themed game through Twitch messages.",
         "id": 45,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/resident_evil_minigame_twitch_bot/cover.jpg",
         "tags": [
             "ahk",
             "twitch_irc",
@@ -1645,7 +1645,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey desktop-sharing prototype with a browser client.",
         "id": 46,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_web_vnc/cover.jpg",
         "tags": [
             "ahk",
             "http",
@@ -1678,7 +1678,7 @@
         "date": "2026/12/02",
         "description": "A Wiimote pairing helper and GUI for assigning buttons to Windows actions.",
         "id": 47,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_wiimote_remapper/cover.jpg",
         "tags": [
             "ahk",
             "bluetooth",
@@ -1707,7 +1707,7 @@
         "date": "2026/12/02",
         "description": "A desktop trainer experiment for a local copy of Nun Massacre.",
         "id": 48,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/creating_a_game_trainer/cover.jpg",
         "tags": [
             "ahk",
             "windows",
@@ -1735,7 +1735,7 @@
         "date": "2026/12/02",
         "description": "AutoHotkey helpers for reading emulated PlayStation state from DuckStation.",
         "id": 49,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/duckstation_memory_lib/cover.jpg",
         "tags": [
             "ahk",
             "duckstation",
@@ -1763,7 +1763,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey library that gives game tools a common interface to emulator memory.",
         "id": 50,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/emuhook_autohotkey/cover.jpg",
         "tags": [
             "ahk",
             "emulators",
@@ -1795,7 +1795,7 @@
         "date": "2026/12/02",
         "description": "An emulator companion that surfaces live Pokémon Crystal state during a run.",
         "id": 51,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_crystal_speedrun_tool/cover.jpg",
         "tags": [
             "ahk",
             "game_boy_color",
@@ -1824,7 +1824,7 @@
         "date": "2026/12/02",
         "description": "A live Wario Land 4 tracker with emulator reads, stage maps and debugging views.",
         "id": 52,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/wario_land_4_speedrun_tool/cover.jpg",
         "tags": [
             "ahk",
             "game_boy_advance",
@@ -1856,7 +1856,7 @@
         "date": "2026/12/02",
         "description": "A Resident Evil 1 speedrun timer that advances on configured room transitions.",
         "id": 53,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_autosplitter/cover.jpg",
         "tags": [
             "ahk",
             "json",
@@ -1889,7 +1889,7 @@
         "date": "2026/12/02",
         "description": "A pair of demos for exchanging messages between Godot and desktop scripts.",
         "id": 54,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/godot_ahk_networking/cover.jpg",
         "tags": [
             "ahk",
             "godot",
@@ -1922,7 +1922,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey tracker that feeds emulated game state into a Godot overlay.",
         "id": 55,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/kirby_dream_land_2_godot_overlay/cover.jpg",
         "tags": [
             "ahk",
             "godot",
@@ -1955,7 +1955,7 @@
         "date": "2026/12/02",
         "description": "A Spring Boot prototype that exposes typed results from local Windows process memory.",
         "id": 56,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/java_spring_boot_memory_api/cover.jpg",
         "tags": [
             "java",
             "spring_boot",
@@ -1988,7 +1988,7 @@
         "date": "2026/12/02",
         "description": "A browser and AutoHotkey test harness for a WebSocket-to-TCP bridge.",
         "id": 57,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/websockify_demo/cover.jpg",
         "tags": [
             "ahk",
             "websockify",
@@ -2021,7 +2021,7 @@
         "date": "2026/12/02",
         "description": "A series of AutoHotkey launchers that wrap a repeatable VPN and SSH workflow.",
         "id": 58,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_one_click_vpn/cover.jpg",
         "tags": [
             "ahk",
             "vpn",
@@ -2050,7 +2050,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey batch tool that archives files based on their last modification date.",
         "id": 59,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/compress_old_files/cover.jpg",
         "tags": [
             "ahk",
             "7_zip",
@@ -2082,7 +2082,7 @@
         "date": "2026/12/02",
         "description": "A Windows desktop face-detection experiment that draws rays between detected face locations.",
         "id": 60,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/trace_faces/cover.jpg",
         "tags": [
             "ahk",
             "gdi",
@@ -2111,7 +2111,7 @@
         "date": "2026/12/02",
         "description": "An emulator-based encounter monitor with single-instance and multi-instance versions.",
         "id": 61,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_crystal_shiny_hunting_bot/cover.jpg",
         "tags": [
             "ahk",
             "game_boy_color",
@@ -2139,7 +2139,7 @@
         "date": "2026/12/02",
         "description": "A small HTTP endpoint for experimenting with requests and responses from AutoHotkey.",
         "id": 62,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/thanks_api/cover.jpg",
         "tags": [
             "ahk",
             "http",
@@ -2171,7 +2171,7 @@
         "date": "2026/12/02",
         "description": "A desktop web panel for sending Wake-on-LAN requests from an AutoHotkey application.",
         "id": 63,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/wake_on_lan_desktop_web/cover.jpg",
         "tags": [
             "ahk",
             "neutron",
@@ -2200,7 +2200,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey launcher for a repeatable TightVNC setup on Windows.",
         "id": 64,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/one_click_vnc/cover.jpg",
         "tags": [
             "ahk",
             "tightvnc",
@@ -2228,7 +2228,7 @@
         "date": "2026/12/02",
         "description": "A native Windows chat client with multiple prototypes for messaging and file exchange.",
         "id": 65,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/autohotkey_messenger/cover.jpg",
         "tags": [
             "ahk",
             "windows_gui",
@@ -2260,7 +2260,7 @@
         "date": "2026/12/02",
         "description": "A client-server card game prototype built with AutoHotkey GUIs and sockets.",
         "id": 66,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/piou_piou_multiplayer/cover.jpg",
         "tags": [
             "ahk",
             "tcp",
@@ -2293,7 +2293,7 @@
         "date": "2026/12/02",
         "description": "A Godot radar driven by live position data from a local Resident Evil 1 session.",
         "id": 67,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/re1_radar_minimap/cover.jpg",
         "tags": [
             "ahk",
             "godot",
@@ -2326,7 +2326,7 @@
         "date": "2026/12/02",
         "description": "A live emulator tracker paired with encounter odds and soft-reset calculations.",
         "id": 68,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_fire_red_tracker/cover.jpg",
         "tags": [
             "ahk",
             "game_boy_advance",
@@ -2355,7 +2355,7 @@
         "date": "2026/12/02",
         "description": "A project that connects a Spinda spot pattern with its Gen III personality value and shiny status.",
         "id": 69,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_spinda_generator/cover.jpg",
         "tags": [
             "ahk",
             "game_boy_advance",
@@ -2383,7 +2383,7 @@
         "date": "2026/12/02",
         "description": "An emulator-driven overlay that displays animated Pokémon sprites based on battle state.",
         "id": 70,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_3d_visualizer/cover.jpg",
         "tags": [
             "ahk",
             "emulators",
@@ -2415,7 +2415,7 @@
         "date": "2026/12/02",
         "description": "A two-player Wario Land 4 map experiment that combines TCP and touch input.",
         "id": 71,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/wario_land_4_multiplayer_touch/cover.jpg",
         "tags": [
             "ahk",
             "tcp",
@@ -2448,7 +2448,7 @@
         "date": "2026/12/02",
         "description": "An emulator experiment that applies a selected Spinda personality value to a local encounter.",
         "id": 72,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_spinda_injector/cover.jpg",
         "tags": [
             "ahk",
             "game_boy_advance",
@@ -2514,7 +2514,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey-to-Godot alert that turns an incoming Pokémon capture event into an animated scene.",
         "id": 74,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_catch_interceptor/cover.jpg",
         "tags": [
             "ahk",
             "godot",
@@ -2547,7 +2547,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey Windows utility that watches for an authorized USB device identifier.",
         "id": 75,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/usblock/cover.jpg",
         "tags": [
             "ahk",
             "windows",
@@ -2576,7 +2576,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey panel for inspecting and controlling audio inputs through OBS WebSocket.",
         "id": 76,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/obs_remote_sound_panel/cover.jpg",
         "tags": [
             "ahk",
             "obs_studio",
@@ -2608,7 +2608,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey monitor for Wii Balance Board readings and calibration.",
         "id": 77,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/wii_balance_board_control/cover.jpg",
         "tags": [
             "ahk",
             "wii_balance_board",
@@ -2641,7 +2641,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey bridge that maps emulated rumble events to a Windows XInput controller.",
         "id": 78,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/gbc_emulator_rumble/cover.jpg",
         "tags": [
             "ahk",
             "game_boy_color",
@@ -2674,7 +2674,7 @@
         "date": "2026/12/02",
         "description": "A Java build of EmuHook with emulator discovery and memory utilities packaged as a Spring Boot application.",
         "id": 79,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/emuhook_java/cover.jpg",
         "tags": [
             "java",
             "spring_boot",
@@ -2707,7 +2707,7 @@
         "date": "2026/12/02",
         "description": "A Windows utility that adjusts monitor brightness based on the active application.",
         "id": 80,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/fireflyfy/cover.jpg",
         "tags": [
             "ahk",
             "windows",
