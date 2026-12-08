@@ -2481,7 +2481,7 @@
         "date": "2026/12/02",
         "description": "A set of Windows input viewers for inspecting buttons and axes through both controller APIs.",
         "id": 73,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/gamepad_viewer/cover.jpg",
         "tags": [
             "ahk",
             "xinput",
@@ -2740,7 +2740,7 @@
         "date": "2026/12/02",
         "description": "IRC client prototypes for an AutoHotkey desktop window and a WebSocket browser view.",
         "id": 81,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/irc_desktop_web_clients/cover.jpg",
         "tags": [
             "ahk",
             "irc",
@@ -2773,7 +2773,7 @@
         "date": "2026/12/02",
         "description": "A Pokémon Crystal experiment bridging chat messages into an emulator-backed Pokégear view.",
         "id": 82,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/game_boy_twitch_chat/cover.jpg",
         "tags": [
             "ahk",
             "irc",
@@ -2806,7 +2806,7 @@
         "date": "2026/12/02",
         "description": "A Godot client for the LibreDeck macro server with configurable button layouts.",
         "id": 83,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/libredeck_godot/cover.jpg",
         "tags": [
             "godot",
             "gdscript",
@@ -2839,7 +2839,7 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey HID library and example suite for Wii Remote sensors and extensions.",
         "id": 84,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/wiimote_sensor_library/cover.jpg",
         "tags": [
             "ahk",
             "bluetooth",
@@ -2864,7 +2864,7 @@
         "date": "2026/12/02",
         "description": "A video showcase of a custom achievement system for Resident Evil 2.",
         "id": 85,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/re2_achievement_system/cover.jpg",
         "tags": [
             "ahk",
             "resident_evil_2"
@@ -2895,7 +2895,15 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey licensing service that validates serials over TCP against a hardware fingerprint.",
         "id": 86,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/tcp_license_server/cover.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/tcp_license_server/cover.jpg",
+                "static/img/personal_projects/tcp_license_server/cover-2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
         "tags": [
             "ahk",
             "tcp",
@@ -2928,7 +2936,15 @@
         "date": "2026/12/02",
         "description": "A Resident Evil 1 ambient health indicator that maps the game’s health state to a Tuya light.",
         "id": 87,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/resident_evil_tuya_health_meter/cover.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/resident_evil_tuya_health_meter/cover.jpg",
+                "static/img/personal_projects/resident_evil_tuya_health_meter/cover-2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
         "tags": [
             "ahk",
             "resident_evil_1",
@@ -2961,7 +2977,7 @@
         "date": "2026/12/02",
         "description": "A Pokémon Crystal research toolkit that turns live emulator state into a set of views for exploring the game.",
         "id": 88,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/pokemon_meets_big_data/cover.jpg",
         "tags": [
             "ahk",
             "emuhook",
@@ -2994,7 +3010,7 @@
         "date": "2026/12/02",
         "description": "An OBS browser overlay for Wario Land 4 progress, driven by JSON over WebSockets.",
         "id": 89,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/wario_land_4_websocket_overlay/cover.jpg",
         "tags": [
             "html",
             "javascript",
@@ -3027,7 +3043,15 @@
         "date": "2026/12/02",
         "description": "An AutoHotkey notification library with a small public webhook adapter in SSH Tunnel Manager.",
         "id": 90,
-        "img": "static/img/personal_projects/ahk.png",
+        "img": "static/img/personal_projects/ahk_notifications_library/cover.jpg",
+        "imageGallery": {
+            "images": [
+                "static/img/personal_projects/ahk_notifications_library/cover.jpg",
+                "static/img/personal_projects/ahk_notifications_library/cover-2.jpg"
+            ],
+            "intervalMs": 4000,
+            "fadeMs": 650
+        },
         "tags": [
             "ahk",
             "winhttp",
