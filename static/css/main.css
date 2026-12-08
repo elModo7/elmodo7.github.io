@@ -3,6 +3,14 @@
   text-decoration: none;
 }
 
+.main-sidebar {
+	overflow-x: hidden;
+}
+
+.main-sidebar .brand-link {
+	max-width: 100%;
+}
+
 figure {
 	margin: 0;
 	padding: 0;
